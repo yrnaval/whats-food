@@ -1,0 +1,2692 @@
+{
+  "dishes": {
+    "ajwain-roti": {
+      "name": "Ajwain Roti",
+      "images": [
+        "images/dishes/ajwain-roti-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Fatimahope",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Nawabi_Gobhi_With_ajwain_Paratha_by_Fatima.jpg"
+        }
+      ]
+    },
+    "aloo-baingan-chokha": {
+      "name": "Aloo Baingan Chokha",
+      "images": [
+        "images/dishes/aloo-baingan-chokha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "RASHMITHAKURSHARMA",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bihari_Cusine-_Litti_and_its_associates.JPG"
+        }
+      ]
+    },
+    "aloo-bhujia": {
+      "name": "Aloo Bhujia",
+      "images": [
+        "images/dishes/aloo-bhujia-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Pullak Parag Khetan",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dum_Aloo_with_spicy_bhujia.jpg"
+        }
+      ]
+    },
+    "aloo-bonda": {
+      "name": "Aloo Bonda",
+      "images": [
+        "images/dishes/aloo-bonda-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Monicasnk",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Bonda.jpg"
+        }
+      ]
+    },
+    "aloo-chana-curry": {
+      "name": "Aloo Chana Curry",
+      "images": [
+        "images/dishes/aloo-chana-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "AjayDas",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bhog_consisting_of_Puri,_Aloo_Sabji,_Chana_Masala,_Khichri,_Halwa,_and_Jalebi_on_Mahanavami_at_Jyoti_Nagar_Durga_Puja_Samiti_pandal,_Jyoti_Nagar,_Dibrugarh_in_2024..jpg"
+        }
+      ]
+    },
+    "aloo-curry": {
+      "name": "Aloo Curry",
+      "images": [
+        "images/dishes/aloo-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "TabassumJawed",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Baigan_Palak_Sabzi.jpg"
+        }
+      ]
+    },
+    "aloo-gadda-vepudu": {
+      "name": "Aloo Gadda Vepudu",
+      "images": [
+        "images/dishes/aloo-gadda-vepudu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ankita dayani",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bateti_(baby_potato)_fry.jpg"
+        }
+      ]
+    },
+    "aloo-matar": {
+      "name": "Aloo Matar",
+      "images": [
+        "images/dishes/aloo-matar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "やましこ",
+          "license": "CC BY-SA 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg"
+        }
+      ]
+    },
+    "aloo-prantha": {
+      "name": "Aloo Paratha",
+      "images": [
+        "images/dishes/aloo-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Gannu03",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha.jpg"
+        }
+      ]
+    },
+    "aloo-pyaz-masaledar": {
+      "name": "Aloo Pyaz Masaledar",
+      "images": [
+        "images/dishes/aloo-pyaz-masaledar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Anirudh Chordia",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rajasthani_Food.JPG"
+        }
+      ]
+    },
+    "aloo-shimla-mirch": {
+      "name": "Aloo Shimla Mirch",
+      "images": [
+        "images/dishes/aloo-shimla-mirch-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Yavnik Jindal",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:My_Indian_Food.jpg"
+        }
+      ]
+    },
+    "andhra-veg-biryani": {
+      "name": "Andhra Veg Biryani",
+      "images": [
+        "images/dishes/andhra-veg-biryani-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Monali.mishra",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_%26_Pomegranate_Raita.jpg"
+        }
+      ]
+    },
+    "arhar-dal": {
+      "name": "Arhar Dal",
+      "images": [
+        "images/dishes/arhar-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nithyasrm",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Toor_dal_tadka.JPG"
+        }
+      ]
+    },
+    "artikai-vepudu": {
+      "name": "Artikai Vepudu (Raw Banana Fry)",
+      "images": [
+        "images/dishes/artikai-vepudu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "MonishaPerli",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Raw_Banana_Fry_FoodBells_of_WELLBELLS_Guntur_AndhraPradesh.jpg"
+        }
+      ]
+    },
+    "avial": {
+      "name": "Avial",
+      "images": [
+        "images/dishes/avial-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Samphotography",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aviyal,Kerala_cuisine.jpg"
+        }
+      ]
+    },
+    "bagara-baingan": {
+      "name": "Bagara Baingan",
+      "images": [
+        "images/dishes/bagara-baingan-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ewan Munro",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bagharay_Baingan_curry.jpg"
+        }
+      ]
+    },
+    "balushahi": {
+      "name": "Balushahi",
+      "images": [
+        "images/dishes/balushahi-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nairdeepa",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Balushahi_(Badshah).JPG"
+        }
+      ]
+    },
+    "beerakaya-pappu": {
+      "name": "Beerakaya Pappu",
+      "images": [
+        "images/dishes/beerakaya-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Neha Sonal",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Lauki_and_Chana_Dal_Curry.jpg"
+        }
+      ]
+    },
+    "besan-barfi": {
+      "name": "Besan Barfi",
+      "images": [
+        "images/dishes/besan-barfi-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vashisthapathak2015",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Besan_Ki_Barfi.JPG"
+        }
+      ]
+    },
+    "bhatura": {
+      "name": "Bhatura",
+      "images": [
+        "images/dishes/bhatura-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "[ https://www.flickr.com/people/12261156@N00 Michael Cot�] from Aus...",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bhatura.jpg"
+        }
+      ]
+    },
+    "bhel-poori": {
+      "name": "Bhel Poori",
+      "images": [
+        "images/dishes/bhel-poori-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mahimaagarwal557",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bhelpuri,_street_food_of_India.jpg"
+        }
+      ]
+    },
+    "bhuna-onion-pulao": {
+      "name": "Bhuna Onion Pulao",
+      "images": [
+        "images/dishes/bhuna-onion-pulao-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Jagisnowjughead",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg"
+        }
+      ]
+    },
+    "bisi-belle-bath": {
+      "name": "Bisi Bele Bath",
+      "images": [
+        "images/dishes/bisi-belle-bath-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Devika.pujari",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bisi_Bele_Bath.jpg"
+        }
+      ]
+    },
+    "black-chana-masala": {
+      "name": "Black Chana Masala",
+      "images": [
+        "images/dishes/black-chana-masala-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Yugaljoshi",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chana-masala.jpg"
+        }
+      ]
+    },
+    "bombay-sandwich": {
+      "name": "Bombay Sandwich",
+      "images": [
+        "images/dishes/bombay-sandwich-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kanikatwl",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_sandwiches.jpg"
+        }
+      ]
+    },
+    "boondi-laddu": {
+      "name": "Boondi Laddu",
+      "images": [
+        "images/dishes/boondi-laddu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Tamizhmuhil",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Boondi_Laddu.JPG"
+        }
+      ]
+    },
+    "boondi-raita": {
+      "name": "Boondi Raita",
+      "images": [
+        "images/dishes/boondi-raita-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ravi Talwar",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Boondi_Raita.JPG"
+        }
+      ]
+    },
+    "bread-pakoda": {
+      "name": "Bread Pakoda",
+      "images": [
+        "images/dishes/bread-pakoda-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mdsmds0",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bread_Pakora_(Stuffed_with_Mashed-Spicy_Potatoes).JPG"
+        }
+      ]
+    },
+    "bread-roll": {
+      "name": "Bread Roll",
+      "images": [
+        "images/dishes/bread-roll-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Meghana Mohanty",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bread_Fritter.jpg"
+        }
+      ]
+    },
+    "brown-bread": {
+      "name": "Brown Bread",
+      "images": [
+        "images/dishes/brown-bread-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:2019-02-06_21_07_49_A_couple_slices_of_Kraft_Singles_White_American_cheese_in_between_two_slices_of_Arnold_Whole_Grain_100%25_Wheat_Bread_in_Dunn_Loring,_Fairfax_County,_Virginia.jpg"
+        }
+      ]
+    },
+    "cabbage-65": {
+      "name": "Cabbage 65",
+      "images": [
+        "images/dishes/cabbage-65-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Andy Li",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:GOBI_65_-_Mini_Madras_2026-05-14.jpg"
+        }
+      ]
+    },
+    "cabbage-pappu": {
+      "name": "Cabbage Pappu",
+      "images": [
+        "images/dishes/cabbage-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sanjay Acharya",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Cabbage_kootu.jpg"
+        }
+      ]
+    },
+    "cabbage-poriyal": {
+      "name": "Cabbage Poriyal",
+      "images": [
+        "images/dishes/cabbage-poriyal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Deviselvam",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Cabbage_and_Carrot_Poriyal.jpg"
+        }
+      ]
+    },
+    "chamagadda-pulusu": {
+      "name": "Chamagadda Pulusu",
+      "images": [
+        "images/dishes/chamagadda-pulusu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "JVRKPRASAD",
+          "license": "CC BY 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%E0%B0%9A%E0%B1%87%E0%B0%AE%E0%B0%A6%E0%B1%81%E0%B0%82%E0%B0%AA%E0%B0%B2%E0%B1%81_%E0%B0%95%E0%B1%82%E0%B0%B0.jpg"
+        }
+      ]
+    },
+    "chana-masala": {
+      "name": "Chana Masala",
+      "images": [
+        "images/dishes/chana-masala-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Johan Bichel Lindegaard from Copenhagen, Denmark",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg"
+        }
+      ]
+    },
+    "chitranna-rice": {
+      "name": "Chitranna Rice",
+      "images": [
+        "images/dishes/chitranna-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Dahivada",
+          "license": "GFDL",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chitranna_(Lemon_Rice)_prepared_by_an_indian_woman.jpg"
+        }
+      ]
+    },
+    "coconut-chutney": {
+      "name": "Coconut Chutney",
+      "images": [
+        "images/dishes/coconut-chutney-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mailz2kumar",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Coconut_Chutney_-_Home_Made.JPG"
+        }
+      ]
+    },
+    "coconut-laddu": {
+      "name": "Coconut Laddu",
+      "images": [
+        "images/dishes/coconut-laddu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "DADalal",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Coconut_Laddu.jpg"
+        }
+      ]
+    },
+    "coconut-rice": {
+      "name": "Coconut Rice",
+      "images": [
+        "images/dishes/coconut-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Jsn.2k11",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Coconut_rice.jpg"
+        }
+      ]
+    },
+    "cold-sandwich": {
+      "name": "Cold Sandwich",
+      "images": [
+        "images/dishes/cold-sandwich-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Katarighe .",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Cucumber_sandwich,_samosas,_potato_chips_and_cake_on_a_plate_-_20110622.jpg"
+        }
+      ]
+    },
+    "cucumber-raita": {
+      "name": "Cucumber Raita",
+      "images": [
+        "images/dishes/cucumber-raita-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Shrutica",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Corn_Biryani_with_Cucumber_Raita.jpg"
+        }
+      ]
+    },
+    "curd-rice": {
+      "name": "Curd Rice",
+      "images": [
+        "images/dishes/curd-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sudharshan Shanmugasundaram",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Curd_Rice.jpg"
+        }
+      ]
+    },
+    "dabeli": {
+      "name": "Dabeli",
+      "images": [
+        "images/dishes/dabeli-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sushant savla",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kutchi_Dabeli.jpg"
+        }
+      ]
+    },
+    "dahi-bhalla": {
+      "name": "Dahi Bhalla",
+      "images": [
+        "images/dishes/dahi-bhalla-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "BhargavVora",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dahi_Vada_(Dahi_Bhalla).jpg"
+        }
+      ]
+    },
+    "dal-makhni": {
+      "name": "Dal Makhni",
+      "images": [
+        "images/dishes/dal-makhni-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "VarshaUpadhya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Parantha,Dal_Makhani,Bhindi_Dry,Paneer_Burji.jpg"
+        }
+      ]
+    },
+    "dal-milijuli": {
+      "name": "Dal Milijuli",
+      "images": [
+        "images/dishes/dal-milijuli-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Monali.mishra",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dal_Fry_Tadka,_Cumin_Rice,_Roasted_Papad_on_the_side.jpg"
+        }
+      ]
+    },
+    "dal-palak": {
+      "name": "Dal Palak",
+      "images": [
+        "images/dishes/dal-palak-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dal_Palak.jpg"
+        }
+      ]
+    },
+    "donda-kaya-fry": {
+      "name": "Dondakaya Fry",
+      "images": [
+        "images/dishes/donda-kaya-fry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Raseswari",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Banana,_ivy_gourd,_potato_stir_fry.jpg"
+        }
+      ]
+    },
+    "drumstick-sambhar": {
+      "name": "Drumstick Sambhar",
+      "images": [
+        "images/dishes/drumstick-sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Booradleyp1",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Sambar_(drumstick).jpg"
+        }
+      ]
+    },
+    "dum-aloo": {
+      "name": "Dum Aloo",
+      "images": [
+        "images/dishes/dum-aloo-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mrudit161187",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dum_Aloo_Kashmiri.jpg"
+        }
+      ]
+    },
+    "fried-rice": {
+      "name": "Veg Fried Rice",
+      "images": [
+        "images/dishes/fried-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Bhaskaranaidu",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Veg._fried_rice._HYD..JPG"
+        }
+      ]
+    },
+    "fruit-custard": {
+      "name": "Fruit Custard",
+      "images": [
+        "images/dishes/fruit-custard-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Deepesh chadha",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Fruit_custard.JPG"
+        }
+      ]
+    },
+    "fruit-raita": {
+      "name": "Fruit Raita",
+      "images": [
+        "images/dishes/fruit-raita-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "HARIOM.AWASTHI",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pineapple_Raita.JPG"
+        }
+      ]
+    },
+    "fryums": {
+      "name": "Fryums",
+      "images": [
+        "images/dishes/fryums-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "JIP",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Papadum_at_restaurant_Milan_Nepal.jpg"
+        }
+      ]
+    },
+    "gajar-ka-halwa": {
+      "name": "Gajar Ka Halwa",
+      "images": [
+        "images/dishes/gajar-ka-halwa-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sharvarism",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Delicious_Gajar_Ka_Halwa.jpg"
+        }
+      ]
+    },
+    "garlic-pepper-rasam": {
+      "name": "Garlic Pepper Rasam",
+      "images": [
+        "images/dishes/garlic-pepper-rasam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Irudayaraj",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tamarind_Rasam_with_pepper.jpg"
+        }
+      ]
+    },
+    "gobhi-prantha": {
+      "name": "Gobhi Paratha",
+      "images": [
+        "images/dishes/gobhi-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Daderot",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_gobi_paratha_-_Massachusetts.jpg"
+        }
+      ]
+    },
+    "green-chutney": {
+      "name": "Green Chutney",
+      "images": [
+        "images/dishes/green-chutney-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Pduaroxxx",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Coriander_mint_chutney.JPG"
+        }
+      ]
+    },
+    "green-salad": {
+      "name": "Green Salad",
+      "images": [
+        "images/dishes/green-salad-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Dev Jadiya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:North_Indian_vegetarian_dinner_feast_with_garlic_naan,_dal_makhani,_paneer_curry,_raita,_green_salad,_and_papad_in_India_02.jpg"
+        }
+      ]
+    },
+    "gulab-jamun": {
+      "name": "Gulab Jamun",
+      "images": [
+        "images/dishes/gulab-jamun-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sayantan Sarkar",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Diwali_greetings_shot_with_Gulab_Jamun_and_Milk_Cake.jpg"
+        }
+      ]
+    },
+    "gutti-vankaya": {
+      "name": "Gutti Vankaya",
+      "images": [
+        "images/dishes/gutti-vankaya-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nare lakshmi devi",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Gutti_vankaya_curry.jpg"
+        }
+      ]
+    },
+    "hakka-noodles": {
+      "name": "Hakka Noodles",
+      "images": [
+        "images/dishes/hakka-noodles-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Farhana Sayyed",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Hakka_Noodles_Veg.jpg"
+        }
+      ]
+    },
+    "hari-moong-dal": {
+      "name": "Hari Moong Dal",
+      "images": [
+        "images/dishes/hari-moong-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vidya pmysore",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Totapuri_moong_dal_kosambari.jpg"
+        }
+      ]
+    },
+    "hing-jeera-aloo": {
+      "name": "Hing Jeera Aloo",
+      "images": [
+        "images/dishes/hing-jeera-aloo-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kanikatwl",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Jeera_aloo_served_with_sprouts_and_dal.jpg"
+        }
+      ]
+    },
+    "hot-pongal": {
+      "name": "Ven Pongal",
+      "images": [
+        "images/dishes/hot-pongal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sudhan Ram",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Ven_Pongal_with_cashew.jpg"
+        }
+      ]
+    },
+    "hyderabadi-biryani": {
+      "name": "Hyderabadi Veg Biryani",
+      "images": [
+        "images/dishes/hyderabadi-biryani-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Monali.mishra",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_%26_Pomegranate_Raita.jpg"
+        }
+      ]
+    },
+    "ice-cream": {
+      "name": "Ice Cream",
+      "images": [
+        "images/dishes/ice-cream-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kanda Noru",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Strawberries_and_vanilla_ice_cream_in_a_blue_bowl_with_a_spoon.jpg"
+        }
+      ]
+    },
+    "idli-with-sambhar": {
+      "name": "Idli with Sambhar",
+      "images": [
+        "images/dishes/idli-with-sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "arvind grover from New York City, USA",
+          "license": "CC BY-SA 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Idli,_sambar_and_coconut_chutney.jpg"
+        }
+      ]
+    },
+    "imly-chutney": {
+      "name": "Imly (Tamarind) Chutney",
+      "images": [
+        "images/dishes/imly-chutney-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nithyasrm",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Meetha_chutney_tamarind_dates_chutney.JPG"
+        }
+      ]
+    },
+    "indori-poha": {
+      "name": "Indori Poha",
+      "images": [
+        "images/dishes/indori-poha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kxnyshk",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Indori_Poha,_New_Delhi.jpg"
+        }
+      ]
+    },
+    "jam": {
+      "name": "Fruit Jam",
+      "images": [
+        "images/dishes/jam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Gaurav Dhwaj Khadka",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Jam_on_Toast.jpg"
+        }
+      ]
+    },
+    "jeera-onion-pulao": {
+      "name": "Jeera Onion Pulao",
+      "images": [
+        "images/dishes/jeera-onion-pulao-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Miansari66",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mattar_Pulao_(Peas_Pullao).JPG"
+        }
+      ]
+    },
+    "jeera-rice": {
+      "name": "Jeera Rice",
+      "images": [
+        "images/dishes/jeera-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sonia Goyal",
+          "license": "CC BY-SA 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG"
+        }
+      ]
+    },
+    "kachouri": {
+      "name": "Kachouri",
+      "images": [
+        "images/dishes/kachouri-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "CookNJoy",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chai_Kachori.jpg"
+        }
+      ]
+    },
+    "kadai-paneer": {
+      "name": "Kadai Paneer",
+      "images": [
+        "images/dishes/kadai-paneer-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Yummy O Yummy",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kadai_Paneer_(15913018051).jpg"
+        }
+      ]
+    },
+    "kandhi-pappu": {
+      "name": "Kandhi Pappu",
+      "images": [
+        "images/dishes/kandhi-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Miansari66",
+          "license": "Public domain",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tur_Dal.JPG"
+        }
+      ]
+    },
+    "kara-kuzhambu": {
+      "name": "Kara Kuzhambu",
+      "images": [
+        "images/dishes/kara-kuzhambu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Thamizhpparithi Maari",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%22Aesthetic_Dal_Kuzhambu-Sambar%22.jpg"
+        }
+      ]
+    },
+    "kerala-urulai-roast": {
+      "name": "Kerala Urulai Roast",
+      "images": [
+        "images/dishes/kerala-urulai-roast-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "United Hotel Management Academy",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Potato_fry_Andhra_Style.jpg"
+        }
+      ]
+    },
+    "ketchup": {
+      "name": "Tomato Ketchup",
+      "images": [
+        "images/dishes/ketchup-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:2020-02-14_06_09_41_A_sample_of_Heinz_Tomato_Ketchup_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+        }
+      ]
+    },
+    "khatta-meetha-petha": {
+      "name": "Khatta Meetha Petha",
+      "images": [
+        "images/dishes/khatta-meetha-petha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mdsmds0",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG"
+        }
+      ]
+    },
+    "kheer": {
+      "name": "Kheer",
+      "images": [
+        "images/dishes/kheer-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kaman7580",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:CHAPATI_%26_KHEER_(RICE_KHEER).JPG"
+        }
+      ]
+    },
+    "khuska": {
+      "name": "Khuska Rice",
+      "images": [
+        "images/dishes/khuska-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Manjeshwari poet mysore",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Saffron_Rice_Or_Basmati_Rice_Kesari_Bath_-_higher_resolution.jpg"
+        }
+      ]
+    },
+    "kulcha": {
+      "name": "Toasted Kulcha",
+      "images": [
+        "images/dishes/kulcha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "DIGJOT SINGH",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Amritsari_Aloo_Kulcha.jpg"
+        }
+      ]
+    },
+    "lauki-raita": {
+      "name": "Lauki / Ghiye Ka Raita",
+      "images": [
+        "images/dishes/lauki-raita-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sonali Nath",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Have_%22Raita%22_Cool_Summer_Mantra.jpg"
+        }
+      ]
+    },
+    "lemon-rice": {
+      "name": "Lemon Rice",
+      "images": [
+        "images/dishes/lemon-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sriraghuveer",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:South_Indian_Lemon_rice.jpg"
+        }
+      ]
+    },
+    "litti": {
+      "name": "Litti",
+      "images": [
+        "images/dishes/litti-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "HrichikHv",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Litti-chokha.jpg"
+        }
+      ]
+    },
+    "lobia-dal": {
+      "name": "Lobia Dal",
+      "images": [
+        "images/dishes/lobia-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Namitakhaire",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Black_eyed_Peas_Curry_and_Pulav.JPG"
+        }
+      ]
+    },
+    "maah-chana-dal": {
+      "name": "Maah Chana Dal",
+      "images": [
+        "images/dishes/maah-chana-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kavaljeet Singh",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Langar_in_Gurudwara_Full_meal_Chapati,Jerra_Rice,Dal_Makhani_and_monng_dal_halwa.jpg"
+        }
+      ]
+    },
+    "maah-ki-dal": {
+      "name": "Maah Ki Dal",
+      "images": [
+        "images/dishes/maah-ki-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "VarshaUpadhya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Parantha,Dal_Makhani,Bhindi_Dry,Paneer_Burji.jpg"
+        }
+      ]
+    },
+    "majjiga-pulusu": {
+      "name": "Majjiga Pulusu",
+      "images": [
+        "images/dishes/majjiga-pulusu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ashwas priya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Majjiga_Pulusu.jpg"
+        }
+      ]
+    },
+    "manchurian": {
+      "name": "Veg Manchurian",
+      "images": [
+        "images/dishes/manchurian-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "HungryKya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:IndianVegManchurianCurry.jpg"
+        }
+      ]
+    },
+    "mangalore-bajji": {
+      "name": "Mangalore Bajji",
+      "images": [
+        "images/dishes/mangalore-bajji-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Rayabhari",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Goli_baje_or_Mangalore_bajji.jpg"
+        }
+      ]
+    },
+    "masala-veg-idli": {
+      "name": "Masala Veg Idli",
+      "images": [
+        "images/dishes/masala-veg-idli-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Jinymystery",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Masala_Idli_with_Chai.JPG"
+        }
+      ]
+    },
+    "matar-gravy": {
+      "name": "Matar Gravy",
+      "images": [
+        "images/dishes/matar-gravy-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mdsmds0",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG"
+        }
+      ]
+    },
+    "matar-mushroom": {
+      "name": "Matar Mushroom",
+      "images": [
+        "images/dishes/matar-mushroom-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Hrishikes",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Matar_mushroom.jpg"
+        }
+      ]
+    },
+    "matar-nutri": {
+      "name": "Matar Nutri (Soya Peas)",
+      "images": [
+        "images/dishes/matar-nutri-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Keerthinellikkalaya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Soya_chunks_takkali_curry.jpg"
+        }
+      ]
+    },
+    "matar-paneer": {
+      "name": "Matar Paneer",
+      "images": [
+        "images/dishes/matar-paneer-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mdsmds0",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG"
+        }
+      ]
+    },
+    "matar-pulao": {
+      "name": "Matar Pulao",
+      "images": [
+        "images/dishes/matar-pulao-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Hartej.hundal",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Matar_Pulao,_boondi_raita,_dry_roasted-papad.JPG"
+        }
+      ]
+    },
+    "meal-maker-curry": {
+      "name": "Meal Maker (Soya) Curry",
+      "images": [
+        "images/dishes/meal-maker-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Keerthinellikkalaya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Soya_chunks_takkali_curry.jpg"
+        }
+      ]
+    },
+    "medu-vada": {
+      "name": "Medu Vada",
+      "images": [
+        "images/dishes/medu-vada-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "OdetomyLife",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Idli_and_Medu_Vada.JPG"
+        }
+      ]
+    },
+    "methi-malai-matar": {
+      "name": "Methi Malai Matar",
+      "images": [
+        "images/dishes/methi-malai-matar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ujjawaoo7",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Methi_Malai_Matar.jpg"
+        }
+      ]
+    },
+    "milk-dalia": {
+      "name": "Milk Dalia",
+      "images": [
+        "images/dishes/milk-dalia-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vashisthapathak2015",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:India_Dalia.JPG"
+        }
+      ]
+    },
+    "minapa-punugulu": {
+      "name": "Minapa Punugulu",
+      "images": [
+        "images/dishes/minapa-punugulu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Pavan santhosh.s",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Andhra_Pradesh_food_01_-_Punugulu_01.jpg"
+        }
+      ]
+    },
+    "mirchi-bajji": {
+      "name": "Mirchi Bajji",
+      "images": [
+        "images/dishes/mirchi-bajji-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sirwon Creations",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mirchi_Bada_Mirchi_bajji.jpg"
+        }
+      ]
+    },
+    "missa-prantha": {
+      "name": "Missa Prantha",
+      "images": [
+        "images/dishes/missa-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sumit Surai",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Missi_Roti.jpg"
+        }
+      ]
+    },
+    "missi-roti": {
+      "name": "Missi Roti",
+      "images": [
+        "images/dishes/missi-roti-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sumit Surai",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Missi_Roti.jpg"
+        }
+      ]
+    },
+    "mix-dal-sprouts": {
+      "name": "Mix Dal Sprouts",
+      "images": [
+        "images/dishes/mix-dal-sprouts-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "অনিরুদ্ধ সরকার",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Moong_Beans_sprouts.jpg"
+        }
+      ]
+    },
+    "mix-veg": {
+      "name": "Mix Veg",
+      "images": [
+        "images/dishes/mix-veg-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Foody1989",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mix_veg_with_garlic_kulcha.jpg"
+        }
+      ]
+    },
+    "mix-veg-kofta": {
+      "name": "Mix Veg Kofta",
+      "images": [
+        "images/dishes/mix-veg-kofta-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mrudit161187",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Malai_Kofta_Curry.jpg"
+        }
+      ]
+    },
+    "mix-veg-raita": {
+      "name": "Mix-Veg Raita",
+      "images": [
+        "images/dishes/mix-veg-raita-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kskhh",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Cucumber_and_Tomato_Raita_(cropped).jpg"
+        }
+      ]
+    },
+    "mix-veg-utthapam": {
+      "name": "Mix Veg Utthapam",
+      "images": [
+        "images/dishes/mix-veg-utthapam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "self",
+          "license": "Public domain",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Uttapam-garnishing.jpg"
+        }
+      ]
+    },
+    "mooli-prantha": {
+      "name": "Mooli Paratha",
+      "images": [
+        "images/dishes/mooli-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Miansari66",
+          "license": "Public domain",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mooli_Ka_Paratha.JPG"
+        }
+      ]
+    },
+    "moong-chhilka-dal": {
+      "name": "Moong Chhilka Dal",
+      "images": [
+        "images/dishes/moong-chhilka-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Miansari66",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Sabut_Moong_Dal_Tadka_(Tarka).JPG"
+        }
+      ]
+    },
+    "moong-dal-halwa": {
+      "name": "Moong Dal Halwa",
+      "images": [
+        "images/dishes/moong-dal-halwa-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Dev Jadiya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Indian_sweets_gulab_jamun,_jalebi,_and_moong_dal_halwa_on_a_patterned_dessert_plate_at_a_banquet_in_India.jpg"
+        }
+      ]
+    },
+    "moong-sprouts": {
+      "name": "Moong Sprouts",
+      "images": [
+        "images/dishes/moong-sprouts-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "অনিরুদ্ধ সরকার",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Moong_Beans_sprouts.jpg"
+        }
+      ]
+    },
+    "mor-kuzhambu": {
+      "name": "Mor Kuzhambu",
+      "images": [
+        "images/dishes/mor-kuzhambu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ranjithsiji",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Butter_milk_kuzhambu_aka_Moru_curry.jpg"
+        }
+      ]
+    },
+    "mudha-pappu": {
+      "name": "Mudha Pappu",
+      "images": [
+        "images/dishes/mudha-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Chrystledsouza",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Toor_dal_rasam.JPG"
+        }
+      ]
+    },
+    "mushroom-chettinad-curry": {
+      "name": "Mushroom Chettinad Curry",
+      "images": [
+        "images/dishes/mushroom-chettinad-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Anagoria",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:20240821_Khumbi_Paneer_Masala_Restaurant_Himalaya_Berlin_anagoria.jpg"
+        }
+      ]
+    },
+    "mushroom-matar": {
+      "name": "Mushroom Matar",
+      "images": [
+        "images/dishes/mushroom-matar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Hrishikes",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Matar_mushroom.jpg"
+        }
+      ]
+    },
+    "mysore-bonda": {
+      "name": "Mysore Bonda",
+      "images": [
+        "images/dishes/mysore-bonda-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kavaljeet Singh",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Mysore_Bonda_and_Puri_Bhaji_of_Rameshwaram_Cafe.jpg"
+        }
+      ]
+    },
+    "mysore-sambhar": {
+      "name": "Mysore Sambhar",
+      "images": [
+        "images/dishes/mysore-sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Faruq Sayyed",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Idli_Sambar(South_Indian).jpg"
+        }
+      ]
+    },
+    "nutri-chilly": {
+      "name": "Nutri Chilly",
+      "images": [
+        "images/dishes/nutri-chilly-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Aindrilachanda",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chilli_Soyabean_Chunks.JPG"
+        }
+      ]
+    },
+    "onion-prantha": {
+      "name": "Onion Paratha",
+      "images": [
+        "images/dishes/onion-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Zeel Patel",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Onion_Corriander_Paratha.JPG"
+        }
+      ]
+    },
+    "pachi-pulusu": {
+      "name": "Pachi Pulusu",
+      "images": [
+        "images/dishes/pachi-pulusu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Randhir.",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pachi_pulusu.jpg"
+        }
+      ]
+    },
+    "palak-paneer": {
+      "name": "Palak Paneer",
+      "images": [
+        "images/dishes/palak-paneer-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "DreamyFlutura11",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg"
+        }
+      ]
+    },
+    "panchratani-dal": {
+      "name": "Panchratani Dal",
+      "images": [
+        "images/dishes/panchratani-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Monali.mishra",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dal_Fry_Tadka,_Cumin_Rice,_Roasted_Papad_on_the_side.jpg"
+        }
+      ]
+    },
+    "paneer-butter-masala": {
+      "name": "Paneer Butter Masala",
+      "images": [
+        "images/dishes/paneer-butter-masala-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "K.Sreeram Wiki",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Butter_Naan_With_Paneer_Butter_Masala.jpg"
+        }
+      ]
+    },
+    "paneer-do-pyaza": {
+      "name": "Paneer Do Pyaza",
+      "images": [
+        "images/dishes/paneer-do-pyaza-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Prads2189",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Paneer_Do-Pyaza.jpg"
+        }
+      ]
+    },
+    "pappu-charu": {
+      "name": "Pappu Charu",
+      "images": [
+        "images/dishes/pappu-charu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Dr Suryakanta Acharya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rice_papad_roti_smabar_rasam-Bengaluru-Karnataka-15.jpg"
+        }
+      ]
+    },
+    "paruppu-urundai-kulambu": {
+      "name": "Paruppu Urundai Kulambu",
+      "images": [
+        "images/dishes/paruppu-urundai-kulambu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "சந்திரகலா",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%E0%AE%AA%E0%AE%B0%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81_%E0%AE%89%E0%AE%B0%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%88_%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.jpg"
+        }
+      ]
+    },
+    "pasi-paruppu-sambar": {
+      "name": "Pasi Paruppu Sambar",
+      "images": [
+        "images/dishes/pasi-paruppu-sambar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Faruq Sayyed",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Idli_Sambar(South_Indian).jpg"
+        }
+      ]
+    },
+    "pav-bhaji": {
+      "name": "Pav Bhaji",
+      "images": [
+        "images/dishes/pav-bhaji-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nehabca24",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Homemade_Pav_Bhaji.jpg"
+        }
+      ]
+    },
+    "peanut-chutney": {
+      "name": "Peanut Chutney",
+      "images": [
+        "images/dishes/peanut-chutney-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Yakshitha",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Coconut_Peanut_Chutney.jpg"
+        }
+      ]
+    },
+    "pepper-rasam": {
+      "name": "Pepper Rasam",
+      "images": [
+        "images/dishes/pepper-rasam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Irudayaraj",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tamarind_Rasam_with_pepper.jpg"
+        }
+      ]
+    },
+    "pickle": {
+      "name": "Indian Pickle",
+      "images": [
+        "images/dishes/pickle-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Cloud2225",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Homemade_Mango_pickle_North_Indian_style.jpg"
+        }
+      ]
+    },
+    "pickled-onion": {
+      "name": "Pickled Onion / Salad",
+      "images": [
+        "images/dishes/pickled-onion-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kotivalo",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pickled_red_onion_in_jar.jpg"
+        }
+      ]
+    },
+    "pindi-chhole": {
+      "name": "Pindi Chhole",
+      "images": [
+        "images/dishes/pindi-chhole-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pindi_Chole_02.jpg"
+        }
+      ]
+    },
+    "plain-curd": {
+      "name": "Plain Curd",
+      "images": [
+        "images/dishes/plain-curd-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Christopher",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Buffalo_curd.jpg"
+        }
+      ]
+    },
+    "plain-prantha": {
+      "name": "Plain Paratha",
+      "images": [
+        "images/dishes/plain-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Durvankur Patil",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Laccha_Paratha.JPG"
+        }
+      ]
+    },
+    "plain-rice": {
+      "name": "Plain Rice",
+      "images": [
+        "images/dishes/plain-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "AlekhyaDas",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Steamed_Basmati_Rice.jpg"
+        }
+      ]
+    },
+    "poori": {
+      "name": "Poori",
+      "images": [
+        "images/dishes/poori-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nivedita Walunj",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Fried_Indian_Bread_-_Puri.jpg"
+        }
+      ]
+    },
+    "potato-65": {
+      "name": "Potato 65",
+      "images": [
+        "images/dishes/potato-65-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "MonishaPerli",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Potato_Fry_FoodBellsofWELLBELLS_Guntur_Andhra.jpg"
+        }
+      ]
+    },
+    "potato-peas-poriyal": {
+      "name": "Potato Peas Poriyal",
+      "images": [
+        "images/dishes/potato-peas-poriyal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "やましこ",
+          "license": "CC BY-SA 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg"
+        }
+      ]
+    },
+    "pudina-rice": {
+      "name": "Pudina Rice",
+      "images": [
+        "images/dishes/pudina-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Deviselvam",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pudina_(Mint)_Rice.jpg"
+        }
+      ]
+    },
+    "puliyodharai": {
+      "name": "Puliyodharai",
+      "images": [
+        "images/dishes/puliyodharai-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Wikimedia Commons contributor",
+          "license": "CC BY-SA 3.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Puliyogare.jpg"
+        }
+      ]
+    },
+    "punjabi-kadhi-pakoda": {
+      "name": "Punjabi Kadhi Pakoda",
+      "images": [
+        "images/dishes/punjabi-kadhi-pakoda-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ams4wiki",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kadhi_Pakora.jpg"
+        }
+      ]
+    },
+    "rajma": {
+      "name": "Rajma",
+      "images": [
+        "images/dishes/rajma-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nithyasrm",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Brinjal_rajma_masala.JPG"
+        }
+      ]
+    },
+    "rasgulla": {
+      "name": "Rasgulla",
+      "images": [
+        "images/dishes/rasgulla-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "HrichikHv",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rasgulla.jpg"
+        }
+      ]
+    },
+    "roti": {
+      "name": "Roti",
+      "images": [
+        "images/dishes/roti-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Gaurav Dhwaj Khadka",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chapati_with_Chana_Curry.jpg"
+        }
+      ]
+    },
+    "sabut-masoor-dal": {
+      "name": "Sabut Masoor Dal",
+      "images": [
+        "images/dishes/sabut-masoor-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Raunaq Afroz",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Lauki_daal_wali,_at_home_,_Uttar_Pradesh.jpg"
+        }
+      ]
+    },
+    "sambhar": {
+      "name": "Sambhar",
+      "images": [
+        "images/dishes/sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sutapa Pal",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Idli_Sambar-Noida-UP-SP004.jpg"
+        }
+      ]
+    },
+    "samosa": {
+      "name": "Samosa",
+      "images": [
+        "images/dishes/samosa-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sangram Keshari Senapati",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Evening_Snacks_Samosa.jpg"
+        }
+      ]
+    },
+    "seasonal-veg": {
+      "name": "Seasonal Veg",
+      "images": [
+        "images/dishes/seasonal-veg-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Devika",
+          "license": "CC BY-SA 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:A_thali_with_daal_roti_bhindi_ki_sabzi_and_mango_pickle.jpg"
+        }
+      ]
+    },
+    "semiya-kheer": {
+      "name": "Semiya Kheer",
+      "images": [
+        "images/dishes/semiya-kheer-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Divya Kudua",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Semiya_Payasam_Vermicelli_Kheer.jpg"
+        }
+      ]
+    },
+    "senaga-pappu": {
+      "name": "Senaga Pappu",
+      "images": [
+        "images/dishes/senaga-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ravi Talwar",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Chana_Dal_Curry.jpg"
+        }
+      ]
+    },
+    "soya-biryani": {
+      "name": "Soya Biryani",
+      "images": [
+        "images/dishes/soya-biryani-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Barthateslisa",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:SoyaBiryani.jpg"
+        }
+      ]
+    },
+    "soya-chaap-masala": {
+      "name": "Soya Chaap Masala",
+      "images": [
+        "images/dishes/soya-chaap-masala-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "anand kumar gupta",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Soya_Chaap_1.JPG"
+        }
+      ]
+    },
+    "soya-paneer-bhurji": {
+      "name": "Soya Paneer Bhurji",
+      "images": [
+        "images/dishes/soya-paneer-bhurji-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mradulkapoor",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Paneer_Bhurji.jpg"
+        }
+      ]
+    },
+    "soya-paneer-prantha": {
+      "name": "Soya Paneer Paratha",
+      "images": [
+        "images/dishes/soya-paneer-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "rovingl",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Awadhi_palak_paneer_paratha_dahi.jpg"
+        }
+      ]
+    },
+    "soyaseed-sprouts": {
+      "name": "Soyaseed Sprouts",
+      "images": [
+        "images/dishes/soyaseed-sprouts-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "অনিরুদ্ধ সরকার",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Moong_Beans_sprouts.jpg"
+        }
+      ]
+    },
+    "spinach-roti": {
+      "name": "Spinach Roti",
+      "images": [
+        "images/dishes/spinach-roti-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "rovingl",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Awadhi_palak_paneer_paratha_dahi.jpg"
+        }
+      ]
+    },
+    "stuffed-prantha": {
+      "name": "Stuffed Mix Paratha",
+      "images": [
+        "images/dishes/stuffed-prantha-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Gannu03",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aloo_Paratha.jpg"
+        }
+      ]
+    },
+    "suji-halwa": {
+      "name": "Suji Halwa",
+      "images": [
+        "images/dishes/suji-halwa-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Er.vishalmehta83",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dry_Fruit_Suji_Halwa.JPG"
+        }
+      ]
+    },
+    "sweet-dalia": {
+      "name": "Sweet Dalia",
+      "images": [
+        "images/dishes/sweet-dalia-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Echpee",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dalia_Cake.JPG"
+        }
+      ]
+    },
+    "tamarind-rasam": {
+      "name": "Tamarind Rasam",
+      "images": [
+        "images/dishes/tamarind-rasam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Miansari66",
+          "license": "Public domain",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rasam.JPG"
+        }
+      ]
+    },
+    "thakkali-sambhar": {
+      "name": "Thakkali Sambhar",
+      "images": [
+        "images/dishes/thakkali-sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ashok Kumar P S",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tomato_sambar_with_dosa.jpg"
+        }
+      ]
+    },
+    "tomato-bath": {
+      "name": "Tomato Bath",
+      "images": [
+        "images/dishes/tomato-bath-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "DineshGowd",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tomato_Bath.jpg"
+        }
+      ]
+    },
+    "tomato-chutney": {
+      "name": "Tomato Chutney",
+      "images": [
+        "images/dishes/tomato-chutney-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Shashimangu",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tomato_Chutney.jpg"
+        }
+      ]
+    },
+    "tomato-gojju": {
+      "name": "Tomato Gojju",
+      "images": [
+        "images/dishes/tomato-gojju-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Manjushree396",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Poori_Tomato_gojju.jpg"
+        }
+      ]
+    },
+    "tomato-pappu": {
+      "name": "Tomato Pappu",
+      "images": [
+        "images/dishes/tomato-pappu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "AjayDas",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Breakfast_plate_-_Puri,_Chana_dal,_Methi_Paneer,_Assamese_sweet_tomato_chutny_(Bilahi_tok)_with_dates_and_dry_fruits,_Kalakand.jpg"
+        }
+      ]
+    },
+    "tomato-rasam": {
+      "name": "Tomato Rasam",
+      "images": [
+        "images/dishes/tomato-rasam-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Hayati123",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tomato_Rasam.jpg"
+        }
+      ]
+    },
+    "tomato-rice": {
+      "name": "Tomato Rice",
+      "images": [
+        "images/dishes/tomato-rice-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nags Viswanathan",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_Recipe,_South_Indian_Style.jpg"
+        }
+      ]
+    },
+    "vada-curry": {
+      "name": "Vada Curry",
+      "images": [
+        "images/dishes/vada-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "wikt:te:User:T.sujatha",
+          "license": "GFDL",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vadakari.jpg"
+        }
+      ]
+    },
+    "vada-pav": {
+      "name": "Vada Pav",
+      "images": [
+        "images/dishes/vada-pav-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sharvarism",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Crunchy_Crispy_Vada_pav.jpg"
+        }
+      ]
+    },
+    "vankaya-curry": {
+      "name": "Vankaya Curry",
+      "images": [
+        "images/dishes/vankaya-curry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Nilekha",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bharali_Vangi_(Stuffed_Brinjal_Curry).jpg"
+        }
+      ]
+    },
+    "veg-65": {
+      "name": "Veg 65",
+      "images": [
+        "images/dishes/veg-65-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Alvinjesusyouth",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Gobi_65_(cauliflower_fry).jpg"
+        }
+      ]
+    },
+    "veg-bajji": {
+      "name": "Veg Bajji",
+      "images": [
+        "images/dishes/veg-bajji-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Mdsmds0",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Onion_Besan_Pakoda.JPG"
+        }
+      ]
+    },
+    "veg-coleslaw-sandwich": {
+      "name": "Veg Coleslaw Sandwich",
+      "images": [
+        "images/dishes/veg-coleslaw-sandwich-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Anna Ekambaram",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Homemade_Healthy_Veg_Sandwich.jpg"
+        }
+      ]
+    },
+    "veg-dum-biryani": {
+      "name": "Veg Dum Biryani",
+      "images": [
+        "images/dishes/veg-dum-biryani-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Fatimahope",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dum_veg_biryani_by_fatima.jpg"
+        }
+      ]
+    },
+    "veg-macaroni": {
+      "name": "Veg Macaroni",
+      "images": [
+        "images/dishes/veg-macaroni-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Alok Singh Chauhan (Thakur)",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Masala_Macroni.jpg"
+        }
+      ]
+    },
+    "veg-pulao": {
+      "name": "Veg Pulao",
+      "images": [
+        "images/dishes/veg-pulao-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sumit Surai",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Veg_Pulao_(Indian_fried_rice).jpg"
+        }
+      ]
+    },
+    "veg-rawa-upma": {
+      "name": "Veg Rawa Upma",
+      "images": [
+        "images/dishes/veg-rawa-upma-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Intodustin",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG"
+        }
+      ]
+    },
+    "veg-stuffed-toast": {
+      "name": "Veg Stuffed Toast",
+      "images": [
+        "images/dishes/veg-stuffed-toast-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Jemin Ramoliya",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_grill_sandwich-Ahmedabad-Gujarat-0005.jpg"
+        }
+      ]
+    },
+    "vegetable-dalia": {
+      "name": "Vegetable Dalia",
+      "images": [
+        "images/dishes/vegetable-dalia-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "QueerEcofeminist",
+          "license": "CC0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Daliya_khichdi.jpg"
+        }
+      ]
+    },
+    "vegetable-khichdi": {
+      "name": "Vegetable Khichdi",
+      "images": [
+        "images/dishes/vegetable-khichdi-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Parmar Tushar",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Fry_-_Khichdi.JPG"
+        }
+      ]
+    },
+    "vegetable-kurma": {
+      "name": "Vegetable Kurma",
+      "images": [
+        "images/dishes/vegetable-kurma-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Vegetable_Korma_03.jpg"
+        }
+      ]
+    },
+    "vegetable-sagu": {
+      "name": "Vegetable Sagu",
+      "images": [
+        "images/dishes/vegetable-sagu-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Deviselvam",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:South_Indian_Mixed_Vegetable_Kurma.jpg"
+        }
+      ]
+    },
+    "vengaya-sambhar": {
+      "name": "Vengaya Sambhar",
+      "images": [
+        "images/dishes/vengaya-sambhar-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Ananth Pattabiraman",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Onion_Sambar.jpg"
+        }
+      ]
+    },
+    "vermicelli-upma": {
+      "name": "Vermicelli Upma",
+      "images": [
+        "images/dishes/vermicelli-upma-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "DineshGowd",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Semiya_Upma_Pickle.jpg"
+        }
+      ]
+    },
+    "white-bread": {
+      "name": "White Bread",
+      "images": [
+        "images/dishes/white-bread-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Kiuauchie",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:HK_food_white_sliced_sanwich_breads_May_2017_Lnv2_02.jpg"
+        }
+      ]
+    },
+    "yellow-dal-fry": {
+      "name": "Yellow Dal Fry",
+      "images": [
+        "images/dishes/yellow-dal-fry-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Yummy O Yummy",
+          "license": "CC BY 2.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Dal_Fry_(15295329183).jpg"
+        }
+      ]
+    },
+    "yellow-moong-dal": {
+      "name": "Yellow Moong Dal",
+      "images": [
+        "images/dishes/yellow-moong-dal-1.jpg"
+      ],
+      "credits": [
+        {
+          "author": "Sumit Surai",
+          "license": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Lunch_-_Wikimedia_Commons_Workshop_-_Kolkata_-_August_2023_-_Yellow_Dal_Tadka.jpg"
+        }
+      ]
+    }
+  }
+}

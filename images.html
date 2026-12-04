@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dish Images · Mess Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #cdd2d6;
+      --tray: #a9b0b6;
+      --cell: #eceff1;
+      --ink: #1c2833;
+      --mute: #58646e;
+      --hot: #e8a317;
+      --green: #3f7a3a;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme=light]) {
+        --bg: #1b2228;
+        --tray: #3a444c;
+        --cell: #27313a;
+        --ink: #e8ecef;
+        --mute: #9aa7b1;
+        --hot: #f0b83a;
+        --green: #7fc276;
+      }
+    }
+    html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.5 Figtree, system-ui, sans-serif;
+    }
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: 2px solid var(--tray);
+      border-radius: 999px;
+      background: var(--cell);
+      color: var(--ink);
+      text-decoration: none;
+      font: 600 14px Figtree, system-ui, sans-serif;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .back-btn:hover {
+      border-color: var(--hot);
+    }
+    .back-btn:focus-visible,
+    .dish-img-btn:focus-visible,
+    .lightbox-close:focus-visible {
+      outline: 3px solid var(--green);
+      outline-offset: 2px;
+    }
+    .cycle-pill {
+      font-size: 13px;
+      color: var(--mute);
+      font-weight: 600;
+    }
+    h1 {
+      font: 900 clamp(34px, 8vw, 62px)/0.95 "Big Shoulders Display", Impact, sans-serif;
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+    .sub {
+      color: var(--mute);
+      margin: 8px 0 18px;
+      font-size: 14px;
+    }
+    .tray-wrap {
+      background: var(--tray);
+      padding: 14px;
+      border-radius: 30px;
+    }
+    .section-block + .section-block {
+      margin-top: 20px;
+    }
+    .section-title {
+      font: 700 24px "Big Shoulders Display", Impact, sans-serif;
+      margin: 0 0 10px 4px;
+      color: var(--ink);
+      letter-spacing: 0.4px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--cell);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.14);
+      display: flex;
+      flex-direction: column;
+    }
+    .media-stack {
+      display: grid;
+      gap: 2px;
+      background: var(--tray);
+    }
+    .media-stack.multi {
+      grid-template-columns: 1fr 1fr;
+    }
+    .dish-img-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: var(--bg);
+      cursor: zoom-in;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+    .dish-img-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+    .dish-img-btn:hover img {
+      transform: scale(1.03);
+    }
+    .placeholder {
+      aspect-ratio: 4 / 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--mute);
+      text-align: center;
+    }
+    .placeholder svg {
+      width: 52px;
+      height: 52px;
+      stroke: var(--mute);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .placeholder span {
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .card-body {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .dish-name {
+      font: 700 20px/1.15 "Big Shoulders Display", Impact, sans-serif;
+      letter-spacing: 0.3px;
+      margin: 0;
+    }
+    .dish-sub {
+      font-size: 12px;
+      color: var(--mute);
+    }
+    .state-card {
+      background: var(--cell);
+      border-radius: 24px;
+      padding: 26px 22px;
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.18);
+      text-align: center;
+    }
+    .state-card h2 {
+      font: 700 28px "Big Shoulders Display", Impact, sans-serif;
+      margin: 0 0 8px;
+    }
+    .state-card p {
+      color: var(--mute);
+      margin: 0 0 16px;
+    }
+    .credits {
+      margin-top: 22px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--mute);
+    }
+    .credits a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    dialog.lightbox {
+      border: 0;
+      border-radius: 22px;
+      padding: 0;
+      max-width: min(92vw, 860px);
+      max-height: 90vh;
+      background: var(--cell);
+      color: var(--ink);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    dialog.lightbox::backdrop {
+      background: rgba(12, 16, 20, 0.78);
+      backdrop-filter: blur(3px);
+    }
+    .lightbox-inner {
+      display: flex;
+      flex-direction: column;
+    }
+    .lightbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--tray);
+    }
+    .lightbox-title {
+      font: 700 24px "Big Shoulders Display", Impact, sans-serif;
+      margin: 0;
+    }
+    .lightbox-close {
+      border: 2px solid var(--tray);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font: 600 13px Figtree, system-ui, sans-serif;
+      cursor: pointer;
+    }
+    .lightbox-img {
+      display: block;
+      max-width: 100%;
+      max-height: 75vh;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+      object-fit: contain;
+      background: #11161a;
+    }
+    @media (max-width: 520px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .tray-wrap {
+        padding: 10px;
+        border-radius: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a class="back-btn" id="backBtn" href="index.html">← Back to Menu</a>
+      <span class="cycle-pill" id="cyclePill"></span>
+    </div>
+    <h1 id="pageTitle">Dish Images</h1>
+    <p class="sub" id="pageSub"></p>
+    <div id="content"></div>
+    <p class="credits" id="credits"></p>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <h2 class="lightbox-title" id="lightboxTitle"></h2>
+        <button type="button" class="lightbox-close" id="lightboxClose">Close</button>
+      </div>
+      <img class="lightbox-img" id="lightboxImg" alt="">
+    </div>
+  </dialog>
+
+  <script src="data/menu.js"></script>
+  <script src="js/dishes.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const dayIdx = DishHelper.parseDayParam(params.get("day"));
+      const cycleRaw = params.get("cycle");
+      const cycleNum = cycleRaw === "1" || cycleRaw === "2" ? Number(cycleRaw) : -1;
+      const mealMeta = DishHelper.parseMealParam(params.get("meal"));
+      const selParam = params.get("sel");
+
+      const backBtn = document.getElementById("backBtn");
+      const cyclePill = document.getElementById("cyclePill");
+      const pageTitle = document.getElementById("pageTitle");
+      const pageSub = document.getElementById("pageSub");
+      const content = document.getElementById("content");
+      const creditsEl = document.getElementById("credits");
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxTitle = document.getElementById("lightboxTitle");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      function computeBackHref() {
+        if (selParam !== null && /^\d+$/.test(selParam)) {
+          const s = Number(selParam);
+          if (s >= 0 && s < 14) return s === 0 ? "index.html" : "index.html?sel=" + s;
+        }
+        if (dayIdx >= 0 && (cycleNum === 1 || cycleNum === 2)) {
+          const targetMenuIdx = (cycleNum - 1) * 7 + dayIdx;
+          const now = new Date();
+          const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+          for (let j = 0; j < 14; j++) {
+            const d = new Date(t0.getTime() + j * day);
+            if (idx(d) === targetMenuIdx) {
+              return j === 0 ? "index.html" : "index.html?sel=" + j;
+            }
+          }
+        }
+        return "index.html";
+      }
+
+      backBtn.href = computeBackHref();
+
+      function platePlaceholderHTML(dishName) {
+        return (
+          '<div class="placeholder" role="img" aria-label="No photo available for ' + escapeHtml(dishName) + '">' +
+            '<svg viewBox="0 0 64 64" aria-hidden="true">' +
+              '<circle cx="32" cy="34" r="20"/>' +
+              '<circle cx="32" cy="34" r="12"/>' +
+              '<path d="M12 16v34M9 16v10c0 3 6 3 6 0V16M52 16v34M52 16c4 4 4 12 0 16"/>' +
+            '</svg>' +
+            '<span>Photo unavailable</span>' +
+          '</div>'
+        );
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function renderError(heading, message) {
+        pageTitle.textContent = "Meal Images";
+        pageSub.textContent = "";
+        content.innerHTML =
+          '<div class="tray-wrap"><div class="state-card">' +
+            '<h2>' + escapeHtml(heading) + '</h2>' +
+            '<p>' + escapeHtml(message) + '</p>' +
+            '<a class="back-btn" href="' + escapeHtml(backBtn.href) + '">← Back to Menu</a>' +
+          '</div></div>';
+      }
+
+      if (dayIdx < 0 || cycleNum < 0 || !mealMeta) {
+        renderError(
+          "Invalid or missing meal selection",
+          "Please open this page from one of the meals on the mess menu so we know which day, cycle, and meal to display."
+        );
+        return;
+      }
+
+      const menuIndex = (cycleNum - 1) * 7 + dayIdx;
+      const menuRow = M[menuIndex];
+      const dayName = DF[dayIdx];
+      const mealTimings = (dayIdx === 0 ? T.h : T.w)[mealMeta.timingIndex];
+      const titleText = mealMeta.label + " - " + dayName + " (Cycle " + cycleNum + ")";
+
+      document.title = titleText + " · Mess Menu";
+      pageTitle.textContent = titleText;
+      cyclePill.textContent = "Menu " + cycleNum + " of 2 · " + dayName;
+      pageSub.textContent = "Serving hours: " + mealTimings + " · Tap any photo to enlarge";
+
+      const sections = DishHelper.getMealSections(menuRow, mealMeta.key);
+      if (!sections.length) {
+        renderError(
+          "No dishes listed",
+          "No dishes were listed for " + mealMeta.label.toLowerCase() + " on " + dayName + " (Cycle " + cycleNum + ")."
+        );
+        return;
+      }
+
+      function openLightbox(src, title) {
+        lightboxTitle.textContent = title;
+        lightboxImg.src = src;
+        lightboxImg.alt = title;
+        if (typeof lightbox.showModal === "function") {
+          lightbox.showModal();
+        } else {
+          lightbox.setAttribute("open", "");
+        }
+      }
+
+      function closeLightbox() {
+        if (typeof lightbox.close === "function") {
+          lightbox.close();
+        } else {
+          lightbox.removeAttribute("open");
+        }
+        lightboxImg.removeAttribute("src");
+      }
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      function renderMenu(dishMap) {
+        const usedCredits = [];
+        const seenCreditUrl = Object.create(null);
+
+        const sectionsHtml = sections.map(function (sec) {
+          const cardsHtml = sec.items.map(function (item) {
+            const entry = dishMap[item.slug] || null;
+            const displayName = (entry && entry.name) ? entry.name : item.raw;
+            const imgs = (entry && Array.isArray(entry.images)) ? entry.images : [];
+            const showSub = displayName.toLowerCase() !== item.raw.toLowerCase() ? item.raw : "";
+
+            if (entry && Array.isArray(entry.credits)) {
+              entry.credits.forEach(function (cr) {
+                if (cr && cr.url && !seenCreditUrl[cr.url]) {
+                  seenCreditUrl[cr.url] = true;
+                  usedCredits.push({ dish: displayName, credit: cr });
+                }
+              });
+            }
+
+            let mediaHtml = "";
+            if (imgs.length > 0) {
+              const stackClass = imgs.length > 1 ? "media-stack multi" : "media-stack";
+              mediaHtml = '<div class="' + stackClass + '">' + imgs.map(function (src, idxNum) {
+                const altText = imgs.length > 1
+                  ? displayName + " (photo " + (idxNum + 1) + ")"
+                  : displayName;
+                return (
+                  '<button type="button" class="dish-img-btn" data-src="' + escapeHtml(src) + '" data-title="' + escapeHtml(displayName) + '" aria-label="Enlarge photo of ' + escapeHtml(displayName) + '">' +
+                    '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(altText) + '" loading="lazy" decoding="async">' +
+                  '</button>'
+                );
+              }).join("") + '</div>';
+            } else {
+              mediaHtml = platePlaceholderHTML(displayName);
+            }
+
+            return (
+              '<article class="card">' +
+                mediaHtml +
+                '<div class="card-body">' +
+                  '<h3 class="dish-name">' + escapeHtml(displayName) + '</h3>' +
+                  (showSub ? '<span class="dish-sub">Menu: ' + escapeHtml(showSub) + '</span>' : '') +
+                '</div>' +
+              '</article>'
+            );
+          }).join("");
+
+          return (
+            '<div class="section-block">' +
+              '<h2 class="section-title">' + escapeHtml(sec.title) + '</h2>' +
+              '<div class="grid">' + cardsHtml + '</div>' +
+            '</div>'
+          );
+        }).join("");
+
+        content.innerHTML = '<div class="tray-wrap">' + sectionsHtml + '</div>';
+
+        content.querySelectorAll(".dish-img-btn img").forEach(function (imgEl) {
+          imgEl.addEventListener("error", function () {
+            const btn = imgEl.closest(".dish-img-btn");
+            const title = btn ? btn.dataset.title || "Dish" : "Dish";
+            const stack = imgEl.closest(".media-stack");
+            if (stack) {
+              stack.outerHTML = platePlaceholderHTML(title);
+            }
+          });
+        });
+
+        content.addEventListener("click", function (e) {
+          const btn = e.target.closest(".dish-img-btn");
+          if (btn) {
+            openLightbox(btn.dataset.src, btn.dataset.title);
+          }
+        });
+
+        if (usedCredits.length) {
+          creditsEl.innerHTML =
+            "<strong>Image credits:</strong> " +
+            usedCredits.map(function (u) {
+              const c = u.credit;
+              const label = escapeHtml(u.dish) + " (" + escapeHtml(c.author || c.source || "Source") + (c.license ? ", " + escapeHtml(c.license) : "") + ")";
+              return '<a href="' + escapeHtml(c.url) + '" target="_blank" rel="noopener noreferrer">' + label + '</a>';
+            }).join(" · ");
+        } else {
+          creditsEl.textContent = "";
+        }
+      }
+
+      fetch("data/dish-images.json")
+        .then(function (res) {
+          if (!res.ok) throw new Error("Failed to load dish images");
+          return res.json();
+        })
+        .then(function (data) {
+          renderMenu(data.dishes || data || {});
+        })
+        .catch(function () {
+          renderMenu({});
+        });
+    })();
+  </script>
+</body>
+</html>

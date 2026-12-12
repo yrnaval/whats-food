@@ -3,7 +3,7 @@
     "ajwain-roti": {
       "name": "Ajwain Roti",
       "images": [
-        "images/dishes/ajwain-roti-1.jpg"
+        "/images/dishes/ajwain-roti-1.jpg"
       ],
       "credits": [
         {
@@ -17,7 +17,7 @@
     "aloo-baingan-chokha": {
       "name": "Aloo Baingan Chokha",
       "images": [
-        "images/dishes/aloo-baingan-chokha-1.jpg"
+        "/images/dishes/aloo-baingan-chokha-1.jpg"
       ],
       "credits": [
         {
@@ -31,7 +31,7 @@
     "aloo-bhujia": {
       "name": "Aloo Bhujia",
       "images": [
-        "images/dishes/aloo-bhujia-1.jpg"
+        "/images/dishes/aloo-bhujia-1.jpg"
       ],
       "credits": [
         {
@@ -45,7 +45,7 @@
     "aloo-bonda": {
       "name": "Aloo Bonda",
       "images": [
-        "images/dishes/aloo-bonda-1.jpg"
+        "/images/dishes/aloo-bonda-1.jpg"
       ],
       "credits": [
         {
@@ -59,7 +59,7 @@
     "aloo-chana-curry": {
       "name": "Aloo Chana Curry",
       "images": [
-        "images/dishes/aloo-chana-curry-1.jpg"
+        "/images/dishes/aloo-chana-curry-1.jpg"
       ],
       "credits": [
         {
@@ -73,7 +73,7 @@
     "aloo-curry": {
       "name": "Aloo Curry",
       "images": [
-        "images/dishes/aloo-curry-1.jpg"
+        "/images/dishes/aloo-curry-1.jpg"
       ],
       "credits": [
         {
@@ -87,7 +87,7 @@
     "aloo-gadda-vepudu": {
       "name": "Aloo Gadda Vepudu",
       "images": [
-        "images/dishes/aloo-gadda-vepudu-1.jpg"
+        "/images/dishes/aloo-gadda-vepudu-1.jpg"
       ],
       "credits": [
         {
@@ -101,7 +101,7 @@
     "aloo-matar": {
       "name": "Aloo Matar",
       "images": [
-        "images/dishes/aloo-matar-1.jpg"
+        "/images/dishes/aloo-matar-1.jpg"
       ],
       "credits": [
         {
@@ -115,7 +115,7 @@
     "aloo-prantha": {
       "name": "Aloo Paratha",
       "images": [
-        "images/dishes/aloo-prantha-1.jpg"
+        "/images/dishes/aloo-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -129,7 +129,7 @@
     "aloo-pyaz-masaledar": {
       "name": "Aloo Pyaz Masaledar",
       "images": [
-        "images/dishes/aloo-pyaz-masaledar-1.jpg"
+        "/images/dishes/aloo-pyaz-masaledar-1.jpg"
       ],
       "credits": [
         {
@@ -143,7 +143,7 @@
     "aloo-shimla-mirch": {
       "name": "Aloo Shimla Mirch",
       "images": [
-        "images/dishes/aloo-shimla-mirch-1.jpg"
+        "/images/dishes/aloo-shimla-mirch-1.jpg"
       ],
       "credits": [
         {
@@ -157,7 +157,7 @@
     "andhra-veg-biryani": {
       "name": "Andhra Veg Biryani",
       "images": [
-        "images/dishes/andhra-veg-biryani-1.jpg"
+        "/images/dishes/andhra-veg-biryani-1.jpg"
       ],
       "credits": [
         {
@@ -171,7 +171,7 @@
     "arhar-dal": {
       "name": "Arhar Dal",
       "images": [
-        "images/dishes/arhar-dal-1.jpg"
+        "/images/dishes/arhar-dal-1.jpg"
       ],
       "credits": [
         {
@@ -185,7 +185,7 @@
     "artikai-vepudu": {
       "name": "Artikai Vepudu (Raw Banana Fry)",
       "images": [
-        "images/dishes/artikai-vepudu-1.jpg"
+        "/images/dishes/artikai-vepudu-1.jpg"
       ],
       "credits": [
         {
@@ -199,7 +199,7 @@
     "avial": {
       "name": "Avial",
       "images": [
-        "images/dishes/avial-1.jpg"
+        "/images/dishes/avial-1.jpg"
       ],
       "credits": [
         {
@@ -213,7 +213,7 @@
     "bagara-baingan": {
       "name": "Bagara Baingan",
       "images": [
-        "images/dishes/bagara-baingan-1.jpg"
+        "/images/dishes/bagara-baingan-1.jpg"
       ],
       "credits": [
         {
@@ -227,7 +227,7 @@
     "balushahi": {
       "name": "Balushahi",
       "images": [
-        "images/dishes/balushahi-1.jpg"
+        "/images/dishes/balushahi-1.jpg"
       ],
       "credits": [
         {
@@ -241,7 +241,7 @@
     "beerakaya-pappu": {
       "name": "Beerakaya Pappu",
       "images": [
-        "images/dishes/beerakaya-pappu-1.jpg"
+        "/images/dishes/beerakaya-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -255,7 +255,7 @@
     "besan-barfi": {
       "name": "Besan Barfi",
       "images": [
-        "images/dishes/besan-barfi-1.jpg"
+        "/images/dishes/besan-barfi-1.jpg"
       ],
       "credits": [
         {
@@ -269,7 +269,7 @@
     "bhatura": {
       "name": "Bhatura",
       "images": [
-        "images/dishes/bhatura-1.jpg"
+        "/images/dishes/bhatura-1.jpg"
       ],
       "credits": [
         {
@@ -283,7 +283,7 @@
     "bhel-poori": {
       "name": "Bhel Poori",
       "images": [
-        "images/dishes/bhel-poori-1.jpg"
+        "/images/dishes/bhel-poori-1.jpg"
       ],
       "credits": [
         {
@@ -297,7 +297,7 @@
     "bhuna-onion-pulao": {
       "name": "Bhuna Onion Pulao",
       "images": [
-        "images/dishes/bhuna-onion-pulao-1.jpg"
+        "/images/dishes/bhuna-onion-pulao-1.jpg"
       ],
       "credits": [
         {
@@ -311,7 +311,7 @@
     "bisi-belle-bath": {
       "name": "Bisi Bele Bath",
       "images": [
-        "images/dishes/bisi-belle-bath-1.jpg"
+        "/images/dishes/bisi-belle-bath-1.jpg"
       ],
       "credits": [
         {
@@ -325,7 +325,7 @@
     "black-chana-masala": {
       "name": "Black Chana Masala",
       "images": [
-        "images/dishes/black-chana-masala-1.jpg"
+        "/images/dishes/black-chana-masala-1.jpg"
       ],
       "credits": [
         {
@@ -339,7 +339,7 @@
     "bombay-sandwich": {
       "name": "Bombay Sandwich",
       "images": [
-        "images/dishes/bombay-sandwich-1.jpg"
+        "/images/dishes/bombay-sandwich-1.jpg"
       ],
       "credits": [
         {
@@ -353,7 +353,7 @@
     "boondi-laddu": {
       "name": "Boondi Laddu",
       "images": [
-        "images/dishes/boondi-laddu-1.jpg"
+        "/images/dishes/boondi-laddu-1.jpg"
       ],
       "credits": [
         {
@@ -367,7 +367,7 @@
     "boondi-raita": {
       "name": "Boondi Raita",
       "images": [
-        "images/dishes/boondi-raita-1.jpg"
+        "/images/dishes/boondi-raita-1.jpg"
       ],
       "credits": [
         {
@@ -381,7 +381,7 @@
     "bread-pakoda": {
       "name": "Bread Pakoda",
       "images": [
-        "images/dishes/bread-pakoda-1.jpg"
+        "/images/dishes/bread-pakoda-1.jpg"
       ],
       "credits": [
         {
@@ -395,7 +395,7 @@
     "bread-roll": {
       "name": "Bread Roll",
       "images": [
-        "images/dishes/bread-roll-1.jpg"
+        "/images/dishes/bread-roll-1.jpg"
       ],
       "credits": [
         {
@@ -409,7 +409,7 @@
     "brown-bread": {
       "name": "Brown Bread",
       "images": [
-        "images/dishes/brown-bread-1.jpg"
+        "/images/dishes/brown-bread-1.jpg"
       ],
       "credits": [
         {
@@ -423,7 +423,7 @@
     "cabbage-65": {
       "name": "Cabbage 65",
       "images": [
-        "images/dishes/cabbage-65-1.jpg"
+        "/images/dishes/cabbage-65-1.jpg"
       ],
       "credits": [
         {
@@ -437,7 +437,7 @@
     "cabbage-pappu": {
       "name": "Cabbage Pappu",
       "images": [
-        "images/dishes/cabbage-pappu-1.jpg"
+        "/images/dishes/cabbage-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -451,7 +451,7 @@
     "cabbage-poriyal": {
       "name": "Cabbage Poriyal",
       "images": [
-        "images/dishes/cabbage-poriyal-1.jpg"
+        "/images/dishes/cabbage-poriyal-1.jpg"
       ],
       "credits": [
         {
@@ -465,7 +465,7 @@
     "chamagadda-pulusu": {
       "name": "Chamagadda Pulusu",
       "images": [
-        "images/dishes/chamagadda-pulusu-1.jpg"
+        "/images/dishes/chamagadda-pulusu-1.jpg"
       ],
       "credits": [
         {
@@ -479,7 +479,7 @@
     "chana-masala": {
       "name": "Chana Masala",
       "images": [
-        "images/dishes/chana-masala-1.jpg"
+        "/images/dishes/chana-masala-1.jpg"
       ],
       "credits": [
         {
@@ -493,7 +493,7 @@
     "chitranna-rice": {
       "name": "Chitranna Rice",
       "images": [
-        "images/dishes/chitranna-rice-1.jpg"
+        "/images/dishes/chitranna-rice-1.jpg"
       ],
       "credits": [
         {
@@ -507,7 +507,7 @@
     "coconut-chutney": {
       "name": "Coconut Chutney",
       "images": [
-        "images/dishes/coconut-chutney-1.jpg"
+        "/images/dishes/coconut-chutney-1.jpg"
       ],
       "credits": [
         {
@@ -521,7 +521,7 @@
     "coconut-laddu": {
       "name": "Coconut Laddu",
       "images": [
-        "images/dishes/coconut-laddu-1.jpg"
+        "/images/dishes/coconut-laddu-1.jpg"
       ],
       "credits": [
         {
@@ -535,7 +535,7 @@
     "coconut-rice": {
       "name": "Coconut Rice",
       "images": [
-        "images/dishes/coconut-rice-1.jpg"
+        "/images/dishes/coconut-rice-1.jpg"
       ],
       "credits": [
         {
@@ -549,7 +549,7 @@
     "cold-sandwich": {
       "name": "Cold Sandwich",
       "images": [
-        "images/dishes/cold-sandwich-1.jpg"
+        "/images/dishes/cold-sandwich-1.jpg"
       ],
       "credits": [
         {
@@ -563,7 +563,7 @@
     "cucumber-raita": {
       "name": "Cucumber Raita",
       "images": [
-        "images/dishes/cucumber-raita-1.jpg"
+        "/images/dishes/cucumber-raita-1.jpg"
       ],
       "credits": [
         {
@@ -577,7 +577,7 @@
     "curd-rice": {
       "name": "Curd Rice",
       "images": [
-        "images/dishes/curd-rice-1.jpg"
+        "/images/dishes/curd-rice-1.jpg"
       ],
       "credits": [
         {
@@ -591,7 +591,7 @@
     "dabeli": {
       "name": "Dabeli",
       "images": [
-        "images/dishes/dabeli-1.jpg"
+        "/images/dishes/dabeli-1.jpg"
       ],
       "credits": [
         {
@@ -605,7 +605,7 @@
     "dahi-bhalla": {
       "name": "Dahi Bhalla",
       "images": [
-        "images/dishes/dahi-bhalla-1.jpg"
+        "/images/dishes/dahi-bhalla-1.jpg"
       ],
       "credits": [
         {
@@ -619,7 +619,7 @@
     "dal-makhni": {
       "name": "Dal Makhni",
       "images": [
-        "images/dishes/dal-makhni-1.jpg"
+        "/images/dishes/dal-makhni-1.jpg"
       ],
       "credits": [
         {
@@ -633,7 +633,7 @@
     "dal-milijuli": {
       "name": "Dal Milijuli",
       "images": [
-        "images/dishes/dal-milijuli-1.jpg"
+        "/images/dishes/dal-milijuli-1.jpg"
       ],
       "credits": [
         {
@@ -647,7 +647,7 @@
     "dal-palak": {
       "name": "Dal Palak",
       "images": [
-        "images/dishes/dal-palak-1.jpg"
+        "/images/dishes/dal-palak-1.jpg"
       ],
       "credits": [
         {
@@ -661,7 +661,7 @@
     "donda-kaya-fry": {
       "name": "Dondakaya Fry",
       "images": [
-        "images/dishes/donda-kaya-fry-1.jpg"
+        "/images/dishes/donda-kaya-fry-1.jpg"
       ],
       "credits": [
         {
@@ -675,7 +675,7 @@
     "drumstick-sambhar": {
       "name": "Drumstick Sambhar",
       "images": [
-        "images/dishes/drumstick-sambhar-1.jpg"
+        "/images/dishes/drumstick-sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -689,7 +689,7 @@
     "dum-aloo": {
       "name": "Dum Aloo",
       "images": [
-        "images/dishes/dum-aloo-1.jpg"
+        "/images/dishes/dum-aloo-1.jpg"
       ],
       "credits": [
         {
@@ -703,7 +703,7 @@
     "fried-rice": {
       "name": "Veg Fried Rice",
       "images": [
-        "images/dishes/fried-rice-1.jpg"
+        "/images/dishes/fried-rice-1.jpg"
       ],
       "credits": [
         {
@@ -717,7 +717,7 @@
     "fruit-custard": {
       "name": "Fruit Custard",
       "images": [
-        "images/dishes/fruit-custard-1.jpg"
+        "/images/dishes/fruit-custard-1.jpg"
       ],
       "credits": [
         {
@@ -731,7 +731,7 @@
     "fruit-raita": {
       "name": "Fruit Raita",
       "images": [
-        "images/dishes/fruit-raita-1.jpg"
+        "/images/dishes/fruit-raita-1.jpg"
       ],
       "credits": [
         {
@@ -745,7 +745,7 @@
     "fryums": {
       "name": "Fryums",
       "images": [
-        "images/dishes/fryums-1.jpg"
+        "/images/dishes/fryums-1.jpg"
       ],
       "credits": [
         {
@@ -759,7 +759,7 @@
     "gajar-ka-halwa": {
       "name": "Gajar Ka Halwa",
       "images": [
-        "images/dishes/gajar-ka-halwa-1.jpg"
+        "/images/dishes/gajar-ka-halwa-1.jpg"
       ],
       "credits": [
         {
@@ -773,7 +773,7 @@
     "garlic-pepper-rasam": {
       "name": "Garlic Pepper Rasam",
       "images": [
-        "images/dishes/garlic-pepper-rasam-1.jpg"
+        "/images/dishes/garlic-pepper-rasam-1.jpg"
       ],
       "credits": [
         {
@@ -787,7 +787,7 @@
     "gobhi-prantha": {
       "name": "Gobhi Paratha",
       "images": [
-        "images/dishes/gobhi-prantha-1.jpg"
+        "/images/dishes/gobhi-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -801,7 +801,7 @@
     "green-chutney": {
       "name": "Green Chutney",
       "images": [
-        "images/dishes/green-chutney-1.jpg"
+        "/images/dishes/green-chutney-1.jpg"
       ],
       "credits": [
         {
@@ -815,7 +815,7 @@
     "green-salad": {
       "name": "Green Salad",
       "images": [
-        "images/dishes/green-salad-1.jpg"
+        "/images/dishes/green-salad-1.jpg"
       ],
       "credits": [
         {
@@ -829,7 +829,7 @@
     "gulab-jamun": {
       "name": "Gulab Jamun",
       "images": [
-        "images/dishes/gulab-jamun-1.jpg"
+        "/images/dishes/gulab-jamun-1.jpg"
       ],
       "credits": [
         {
@@ -843,7 +843,7 @@
     "gutti-vankaya": {
       "name": "Gutti Vankaya",
       "images": [
-        "images/dishes/gutti-vankaya-1.jpg"
+        "/images/dishes/gutti-vankaya-1.jpg"
       ],
       "credits": [
         {
@@ -857,7 +857,7 @@
     "hakka-noodles": {
       "name": "Hakka Noodles",
       "images": [
-        "images/dishes/hakka-noodles-1.jpg"
+        "/images/dishes/hakka-noodles-1.jpg"
       ],
       "credits": [
         {
@@ -871,7 +871,7 @@
     "hari-moong-dal": {
       "name": "Hari Moong Dal",
       "images": [
-        "images/dishes/hari-moong-dal-1.jpg"
+        "/images/dishes/hari-moong-dal-1.jpg"
       ],
       "credits": [
         {
@@ -885,7 +885,7 @@
     "hing-jeera-aloo": {
       "name": "Hing Jeera Aloo",
       "images": [
-        "images/dishes/hing-jeera-aloo-1.jpg"
+        "/images/dishes/hing-jeera-aloo-1.jpg"
       ],
       "credits": [
         {
@@ -899,7 +899,7 @@
     "hot-pongal": {
       "name": "Ven Pongal",
       "images": [
-        "images/dishes/hot-pongal-1.jpg"
+        "/images/dishes/hot-pongal-1.jpg"
       ],
       "credits": [
         {
@@ -913,7 +913,7 @@
     "hyderabadi-biryani": {
       "name": "Hyderabadi Veg Biryani",
       "images": [
-        "images/dishes/hyderabadi-biryani-1.jpg"
+        "/images/dishes/hyderabadi-biryani-1.jpg"
       ],
       "credits": [
         {
@@ -927,7 +927,7 @@
     "ice-cream": {
       "name": "Ice Cream",
       "images": [
-        "images/dishes/ice-cream-1.jpg"
+        "/images/dishes/ice-cream-1.jpg"
       ],
       "credits": [
         {
@@ -941,7 +941,7 @@
     "idli-with-sambhar": {
       "name": "Idli with Sambhar",
       "images": [
-        "images/dishes/idli-with-sambhar-1.jpg"
+        "/images/dishes/idli-with-sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -955,7 +955,7 @@
     "imly-chutney": {
       "name": "Imly (Tamarind) Chutney",
       "images": [
-        "images/dishes/imly-chutney-1.jpg"
+        "/images/dishes/imly-chutney-1.jpg"
       ],
       "credits": [
         {
@@ -969,7 +969,7 @@
     "indori-poha": {
       "name": "Indori Poha",
       "images": [
-        "images/dishes/indori-poha-1.jpg"
+        "/images/dishes/indori-poha-1.jpg"
       ],
       "credits": [
         {
@@ -983,7 +983,7 @@
     "jam": {
       "name": "Fruit Jam",
       "images": [
-        "images/dishes/jam-1.jpg"
+        "/images/dishes/jam-1.jpg"
       ],
       "credits": [
         {
@@ -997,7 +997,7 @@
     "jeera-onion-pulao": {
       "name": "Jeera Onion Pulao",
       "images": [
-        "images/dishes/jeera-onion-pulao-1.jpg"
+        "/images/dishes/jeera-onion-pulao-1.jpg"
       ],
       "credits": [
         {
@@ -1011,7 +1011,7 @@
     "jeera-rice": {
       "name": "Jeera Rice",
       "images": [
-        "images/dishes/jeera-rice-1.jpg"
+        "/images/dishes/jeera-rice-1.jpg"
       ],
       "credits": [
         {
@@ -1025,7 +1025,7 @@
     "kachouri": {
       "name": "Kachouri",
       "images": [
-        "images/dishes/kachouri-1.jpg"
+        "/images/dishes/kachouri-1.jpg"
       ],
       "credits": [
         {
@@ -1039,7 +1039,7 @@
     "kadai-paneer": {
       "name": "Kadai Paneer",
       "images": [
-        "images/dishes/kadai-paneer-1.jpg"
+        "/images/dishes/kadai-paneer-1.jpg"
       ],
       "credits": [
         {
@@ -1053,7 +1053,7 @@
     "kandhi-pappu": {
       "name": "Kandhi Pappu",
       "images": [
-        "images/dishes/kandhi-pappu-1.jpg"
+        "/images/dishes/kandhi-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -1067,7 +1067,7 @@
     "kara-kuzhambu": {
       "name": "Kara Kuzhambu",
       "images": [
-        "images/dishes/kara-kuzhambu-1.jpg"
+        "/images/dishes/kara-kuzhambu-1.jpg"
       ],
       "credits": [
         {
@@ -1081,7 +1081,7 @@
     "kerala-urulai-roast": {
       "name": "Kerala Urulai Roast",
       "images": [
-        "images/dishes/kerala-urulai-roast-1.jpg"
+        "/images/dishes/kerala-urulai-roast-1.jpg"
       ],
       "credits": [
         {
@@ -1095,7 +1095,7 @@
     "ketchup": {
       "name": "Tomato Ketchup",
       "images": [
-        "images/dishes/ketchup-1.jpg"
+        "/images/dishes/ketchup-1.jpg"
       ],
       "credits": [
         {
@@ -1109,7 +1109,7 @@
     "khatta-meetha-petha": {
       "name": "Khatta Meetha Petha",
       "images": [
-        "images/dishes/khatta-meetha-petha-1.jpg"
+        "/images/dishes/khatta-meetha-petha-1.jpg"
       ],
       "credits": [
         {
@@ -1123,7 +1123,7 @@
     "kheer": {
       "name": "Kheer",
       "images": [
-        "images/dishes/kheer-1.jpg"
+        "/images/dishes/kheer-1.jpg"
       ],
       "credits": [
         {
@@ -1137,7 +1137,7 @@
     "khuska": {
       "name": "Khuska Rice",
       "images": [
-        "images/dishes/khuska-1.jpg"
+        "/images/dishes/khuska-1.jpg"
       ],
       "credits": [
         {
@@ -1151,7 +1151,7 @@
     "kulcha": {
       "name": "Toasted Kulcha",
       "images": [
-        "images/dishes/kulcha-1.jpg"
+        "/images/dishes/kulcha-1.jpg"
       ],
       "credits": [
         {
@@ -1165,7 +1165,7 @@
     "lauki-raita": {
       "name": "Lauki / Ghiye Ka Raita",
       "images": [
-        "images/dishes/lauki-raita-1.jpg"
+        "/images/dishes/lauki-raita-1.jpg"
       ],
       "credits": [
         {
@@ -1179,7 +1179,7 @@
     "lemon-rice": {
       "name": "Lemon Rice",
       "images": [
-        "images/dishes/lemon-rice-1.jpg"
+        "/images/dishes/lemon-rice-1.jpg"
       ],
       "credits": [
         {
@@ -1193,7 +1193,7 @@
     "litti": {
       "name": "Litti",
       "images": [
-        "images/dishes/litti-1.jpg"
+        "/images/dishes/litti-1.jpg"
       ],
       "credits": [
         {
@@ -1207,7 +1207,7 @@
     "lobia-dal": {
       "name": "Lobia Dal",
       "images": [
-        "images/dishes/lobia-dal-1.jpg"
+        "/images/dishes/lobia-dal-1.jpg"
       ],
       "credits": [
         {
@@ -1221,7 +1221,7 @@
     "maah-chana-dal": {
       "name": "Maah Chana Dal",
       "images": [
-        "images/dishes/maah-chana-dal-1.jpg"
+        "/images/dishes/maah-chana-dal-1.jpg"
       ],
       "credits": [
         {
@@ -1235,7 +1235,7 @@
     "maah-ki-dal": {
       "name": "Maah Ki Dal",
       "images": [
-        "images/dishes/maah-ki-dal-1.jpg"
+        "/images/dishes/maah-ki-dal-1.jpg"
       ],
       "credits": [
         {
@@ -1249,7 +1249,7 @@
     "majjiga-pulusu": {
       "name": "Majjiga Pulusu",
       "images": [
-        "images/dishes/majjiga-pulusu-1.jpg"
+        "/images/dishes/majjiga-pulusu-1.jpg"
       ],
       "credits": [
         {
@@ -1263,7 +1263,7 @@
     "manchurian": {
       "name": "Veg Manchurian",
       "images": [
-        "images/dishes/manchurian-1.jpg"
+        "/images/dishes/manchurian-1.jpg"
       ],
       "credits": [
         {
@@ -1277,7 +1277,7 @@
     "mangalore-bajji": {
       "name": "Mangalore Bajji",
       "images": [
-        "images/dishes/mangalore-bajji-1.jpg"
+        "/images/dishes/mangalore-bajji-1.jpg"
       ],
       "credits": [
         {
@@ -1291,7 +1291,7 @@
     "masala-veg-idli": {
       "name": "Masala Veg Idli",
       "images": [
-        "images/dishes/masala-veg-idli-1.jpg"
+        "/images/dishes/masala-veg-idli-1.jpg"
       ],
       "credits": [
         {
@@ -1305,7 +1305,7 @@
     "matar-gravy": {
       "name": "Matar Gravy",
       "images": [
-        "images/dishes/matar-gravy-1.jpg"
+        "/images/dishes/matar-gravy-1.jpg"
       ],
       "credits": [
         {
@@ -1319,7 +1319,7 @@
     "matar-mushroom": {
       "name": "Matar Mushroom",
       "images": [
-        "images/dishes/matar-mushroom-1.jpg"
+        "/images/dishes/matar-mushroom-1.jpg"
       ],
       "credits": [
         {
@@ -1333,7 +1333,7 @@
     "matar-nutri": {
       "name": "Matar Nutri (Soya Peas)",
       "images": [
-        "images/dishes/matar-nutri-1.jpg"
+        "/images/dishes/matar-nutri-1.jpg"
       ],
       "credits": [
         {
@@ -1347,7 +1347,7 @@
     "matar-paneer": {
       "name": "Matar Paneer",
       "images": [
-        "images/dishes/matar-paneer-1.jpg"
+        "/images/dishes/matar-paneer-1.jpg"
       ],
       "credits": [
         {
@@ -1361,7 +1361,7 @@
     "matar-pulao": {
       "name": "Matar Pulao",
       "images": [
-        "images/dishes/matar-pulao-1.jpg"
+        "/images/dishes/matar-pulao-1.jpg"
       ],
       "credits": [
         {
@@ -1375,7 +1375,7 @@
     "meal-maker-curry": {
       "name": "Meal Maker (Soya) Curry",
       "images": [
-        "images/dishes/meal-maker-curry-1.jpg"
+        "/images/dishes/meal-maker-curry-1.jpg"
       ],
       "credits": [
         {
@@ -1389,7 +1389,7 @@
     "medu-vada": {
       "name": "Medu Vada",
       "images": [
-        "images/dishes/medu-vada-1.jpg"
+        "/images/dishes/medu-vada-1.jpg"
       ],
       "credits": [
         {
@@ -1403,7 +1403,7 @@
     "methi-malai-matar": {
       "name": "Methi Malai Matar",
       "images": [
-        "images/dishes/methi-malai-matar-1.jpg"
+        "/images/dishes/methi-malai-matar-1.jpg"
       ],
       "credits": [
         {
@@ -1417,7 +1417,7 @@
     "milk-dalia": {
       "name": "Milk Dalia",
       "images": [
-        "images/dishes/milk-dalia-1.jpg"
+        "/images/dishes/milk-dalia-1.jpg"
       ],
       "credits": [
         {
@@ -1431,7 +1431,7 @@
     "minapa-punugulu": {
       "name": "Minapa Punugulu",
       "images": [
-        "images/dishes/minapa-punugulu-1.jpg"
+        "/images/dishes/minapa-punugulu-1.jpg"
       ],
       "credits": [
         {
@@ -1445,7 +1445,7 @@
     "mirchi-bajji": {
       "name": "Mirchi Bajji",
       "images": [
-        "images/dishes/mirchi-bajji-1.jpg"
+        "/images/dishes/mirchi-bajji-1.jpg"
       ],
       "credits": [
         {
@@ -1459,7 +1459,7 @@
     "missa-prantha": {
       "name": "Missa Prantha",
       "images": [
-        "images/dishes/missa-prantha-1.jpg"
+        "/images/dishes/missa-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -1473,7 +1473,7 @@
     "missi-roti": {
       "name": "Missi Roti",
       "images": [
-        "images/dishes/missi-roti-1.jpg"
+        "/images/dishes/missi-roti-1.jpg"
       ],
       "credits": [
         {
@@ -1487,7 +1487,7 @@
     "mix-dal-sprouts": {
       "name": "Mix Dal Sprouts",
       "images": [
-        "images/dishes/mix-dal-sprouts-1.jpg"
+        "/images/dishes/mix-dal-sprouts-1.jpg"
       ],
       "credits": [
         {
@@ -1501,7 +1501,7 @@
     "mix-veg": {
       "name": "Mix Veg",
       "images": [
-        "images/dishes/mix-veg-1.jpg"
+        "/images/dishes/mix-veg-1.jpg"
       ],
       "credits": [
         {
@@ -1515,7 +1515,7 @@
     "mix-veg-kofta": {
       "name": "Mix Veg Kofta",
       "images": [
-        "images/dishes/mix-veg-kofta-1.jpg"
+        "/images/dishes/mix-veg-kofta-1.jpg"
       ],
       "credits": [
         {
@@ -1529,7 +1529,7 @@
     "mix-veg-raita": {
       "name": "Mix-Veg Raita",
       "images": [
-        "images/dishes/mix-veg-raita-1.jpg"
+        "/images/dishes/mix-veg-raita-1.jpg"
       ],
       "credits": [
         {
@@ -1543,7 +1543,7 @@
     "mix-veg-utthapam": {
       "name": "Mix Veg Utthapam",
       "images": [
-        "images/dishes/mix-veg-utthapam-1.jpg"
+        "/images/dishes/mix-veg-utthapam-1.jpg"
       ],
       "credits": [
         {
@@ -1557,7 +1557,7 @@
     "mooli-prantha": {
       "name": "Mooli Paratha",
       "images": [
-        "images/dishes/mooli-prantha-1.jpg"
+        "/images/dishes/mooli-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -1571,7 +1571,7 @@
     "moong-chhilka-dal": {
       "name": "Moong Chhilka Dal",
       "images": [
-        "images/dishes/moong-chhilka-dal-1.jpg"
+        "/images/dishes/moong-chhilka-dal-1.jpg"
       ],
       "credits": [
         {
@@ -1585,7 +1585,7 @@
     "moong-dal-halwa": {
       "name": "Moong Dal Halwa",
       "images": [
-        "images/dishes/moong-dal-halwa-1.jpg"
+        "/images/dishes/moong-dal-halwa-1.jpg"
       ],
       "credits": [
         {
@@ -1599,7 +1599,7 @@
     "moong-sprouts": {
       "name": "Moong Sprouts",
       "images": [
-        "images/dishes/moong-sprouts-1.jpg"
+        "/images/dishes/moong-sprouts-1.jpg"
       ],
       "credits": [
         {
@@ -1613,7 +1613,7 @@
     "mor-kuzhambu": {
       "name": "Mor Kuzhambu",
       "images": [
-        "images/dishes/mor-kuzhambu-1.jpg"
+        "/images/dishes/mor-kuzhambu-1.jpg"
       ],
       "credits": [
         {
@@ -1627,7 +1627,7 @@
     "mudha-pappu": {
       "name": "Mudha Pappu",
       "images": [
-        "images/dishes/mudha-pappu-1.jpg"
+        "/images/dishes/mudha-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -1641,7 +1641,7 @@
     "mushroom-chettinad-curry": {
       "name": "Mushroom Chettinad Curry",
       "images": [
-        "images/dishes/mushroom-chettinad-curry-1.jpg"
+        "/images/dishes/mushroom-chettinad-curry-1.jpg"
       ],
       "credits": [
         {
@@ -1655,7 +1655,7 @@
     "mushroom-matar": {
       "name": "Mushroom Matar",
       "images": [
-        "images/dishes/mushroom-matar-1.jpg"
+        "/images/dishes/mushroom-matar-1.jpg"
       ],
       "credits": [
         {
@@ -1669,7 +1669,7 @@
     "mysore-bonda": {
       "name": "Mysore Bonda",
       "images": [
-        "images/dishes/mysore-bonda-1.jpg"
+        "/images/dishes/mysore-bonda-1.jpg"
       ],
       "credits": [
         {
@@ -1683,7 +1683,7 @@
     "mysore-sambhar": {
       "name": "Mysore Sambhar",
       "images": [
-        "images/dishes/mysore-sambhar-1.jpg"
+        "/images/dishes/mysore-sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -1697,7 +1697,7 @@
     "nutri-chilly": {
       "name": "Nutri Chilly",
       "images": [
-        "images/dishes/nutri-chilly-1.jpg"
+        "/images/dishes/nutri-chilly-1.jpg"
       ],
       "credits": [
         {
@@ -1711,7 +1711,7 @@
     "onion-prantha": {
       "name": "Onion Paratha",
       "images": [
-        "images/dishes/onion-prantha-1.jpg"
+        "/images/dishes/onion-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -1725,7 +1725,7 @@
     "pachi-pulusu": {
       "name": "Pachi Pulusu",
       "images": [
-        "images/dishes/pachi-pulusu-1.jpg"
+        "/images/dishes/pachi-pulusu-1.jpg"
       ],
       "credits": [
         {
@@ -1739,7 +1739,7 @@
     "palak-paneer": {
       "name": "Palak Paneer",
       "images": [
-        "images/dishes/palak-paneer-1.jpg"
+        "/images/dishes/palak-paneer-1.jpg"
       ],
       "credits": [
         {
@@ -1753,7 +1753,7 @@
     "panchratani-dal": {
       "name": "Panchratani Dal",
       "images": [
-        "images/dishes/panchratani-dal-1.jpg"
+        "/images/dishes/panchratani-dal-1.jpg"
       ],
       "credits": [
         {
@@ -1767,7 +1767,7 @@
     "paneer-butter-masala": {
       "name": "Paneer Butter Masala",
       "images": [
-        "images/dishes/paneer-butter-masala-1.jpg"
+        "/images/dishes/paneer-butter-masala-1.jpg"
       ],
       "credits": [
         {
@@ -1781,7 +1781,7 @@
     "paneer-do-pyaza": {
       "name": "Paneer Do Pyaza",
       "images": [
-        "images/dishes/paneer-do-pyaza-1.jpg"
+        "/images/dishes/paneer-do-pyaza-1.jpg"
       ],
       "credits": [
         {
@@ -1795,7 +1795,7 @@
     "pappu-charu": {
       "name": "Pappu Charu",
       "images": [
-        "images/dishes/pappu-charu-1.jpg"
+        "/images/dishes/pappu-charu-1.jpg"
       ],
       "credits": [
         {
@@ -1809,7 +1809,7 @@
     "paruppu-urundai-kulambu": {
       "name": "Paruppu Urundai Kulambu",
       "images": [
-        "images/dishes/paruppu-urundai-kulambu-1.jpg"
+        "/images/dishes/paruppu-urundai-kulambu-1.jpg"
       ],
       "credits": [
         {
@@ -1823,7 +1823,7 @@
     "pasi-paruppu-sambar": {
       "name": "Pasi Paruppu Sambar",
       "images": [
-        "images/dishes/pasi-paruppu-sambar-1.jpg"
+        "/images/dishes/pasi-paruppu-sambar-1.jpg"
       ],
       "credits": [
         {
@@ -1837,7 +1837,7 @@
     "pav-bhaji": {
       "name": "Pav Bhaji",
       "images": [
-        "images/dishes/pav-bhaji-1.jpg"
+        "/images/dishes/pav-bhaji-1.jpg"
       ],
       "credits": [
         {
@@ -1851,7 +1851,7 @@
     "peanut-chutney": {
       "name": "Peanut Chutney",
       "images": [
-        "images/dishes/peanut-chutney-1.jpg"
+        "/images/dishes/peanut-chutney-1.jpg"
       ],
       "credits": [
         {
@@ -1865,7 +1865,7 @@
     "pepper-rasam": {
       "name": "Pepper Rasam",
       "images": [
-        "images/dishes/pepper-rasam-1.jpg"
+        "/images/dishes/pepper-rasam-1.jpg"
       ],
       "credits": [
         {
@@ -1879,7 +1879,7 @@
     "pickle": {
       "name": "Indian Pickle",
       "images": [
-        "images/dishes/pickle-1.jpg"
+        "/images/dishes/pickle-1.jpg"
       ],
       "credits": [
         {
@@ -1893,7 +1893,7 @@
     "pickled-onion": {
       "name": "Pickled Onion / Salad",
       "images": [
-        "images/dishes/pickled-onion-1.jpg"
+        "/images/dishes/pickled-onion-1.jpg"
       ],
       "credits": [
         {
@@ -1907,7 +1907,7 @@
     "pindi-chhole": {
       "name": "Pindi Chhole",
       "images": [
-        "images/dishes/pindi-chhole-1.jpg"
+        "/images/dishes/pindi-chhole-1.jpg"
       ],
       "credits": [
         {
@@ -1921,7 +1921,7 @@
     "plain-curd": {
       "name": "Plain Curd",
       "images": [
-        "images/dishes/plain-curd-1.jpg"
+        "/images/dishes/plain-curd-1.jpg"
       ],
       "credits": [
         {
@@ -1935,7 +1935,7 @@
     "plain-prantha": {
       "name": "Plain Paratha",
       "images": [
-        "images/dishes/plain-prantha-1.jpg"
+        "/images/dishes/plain-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -1949,7 +1949,7 @@
     "plain-rice": {
       "name": "Plain Rice",
       "images": [
-        "images/dishes/plain-rice-1.jpg"
+        "/images/dishes/plain-rice-1.jpg"
       ],
       "credits": [
         {
@@ -1963,7 +1963,7 @@
     "poori": {
       "name": "Poori",
       "images": [
-        "images/dishes/poori-1.jpg"
+        "/images/dishes/poori-1.jpg"
       ],
       "credits": [
         {
@@ -1977,7 +1977,7 @@
     "potato-65": {
       "name": "Potato 65",
       "images": [
-        "images/dishes/potato-65-1.jpg"
+        "/images/dishes/potato-65-1.jpg"
       ],
       "credits": [
         {
@@ -1991,7 +1991,7 @@
     "potato-peas-poriyal": {
       "name": "Potato Peas Poriyal",
       "images": [
-        "images/dishes/potato-peas-poriyal-1.jpg"
+        "/images/dishes/potato-peas-poriyal-1.jpg"
       ],
       "credits": [
         {
@@ -2005,7 +2005,7 @@
     "pudina-rice": {
       "name": "Pudina Rice",
       "images": [
-        "images/dishes/pudina-rice-1.jpg"
+        "/images/dishes/pudina-rice-1.jpg"
       ],
       "credits": [
         {
@@ -2019,7 +2019,7 @@
     "puliyodharai": {
       "name": "Puliyodharai",
       "images": [
-        "images/dishes/puliyodharai-1.jpg"
+        "/images/dishes/puliyodharai-1.jpg"
       ],
       "credits": [
         {
@@ -2033,7 +2033,7 @@
     "punjabi-kadhi-pakoda": {
       "name": "Punjabi Kadhi Pakoda",
       "images": [
-        "images/dishes/punjabi-kadhi-pakoda-1.jpg"
+        "/images/dishes/punjabi-kadhi-pakoda-1.jpg"
       ],
       "credits": [
         {
@@ -2047,7 +2047,7 @@
     "rajma": {
       "name": "Rajma",
       "images": [
-        "images/dishes/rajma-1.jpg"
+        "/images/dishes/rajma-1.jpg"
       ],
       "credits": [
         {
@@ -2061,7 +2061,7 @@
     "rasgulla": {
       "name": "Rasgulla",
       "images": [
-        "images/dishes/rasgulla-1.jpg"
+        "/images/dishes/rasgulla-1.jpg"
       ],
       "credits": [
         {
@@ -2075,7 +2075,7 @@
     "roti": {
       "name": "Roti",
       "images": [
-        "images/dishes/roti-1.jpg"
+        "/images/dishes/roti-1.jpg"
       ],
       "credits": [
         {
@@ -2089,7 +2089,7 @@
     "sabut-masoor-dal": {
       "name": "Sabut Masoor Dal",
       "images": [
-        "images/dishes/sabut-masoor-dal-1.jpg"
+        "/images/dishes/sabut-masoor-dal-1.jpg"
       ],
       "credits": [
         {
@@ -2103,7 +2103,7 @@
     "sambhar": {
       "name": "Sambhar",
       "images": [
-        "images/dishes/sambhar-1.jpg"
+        "/images/dishes/sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -2117,7 +2117,7 @@
     "samosa": {
       "name": "Samosa",
       "images": [
-        "images/dishes/samosa-1.jpg"
+        "/images/dishes/samosa-1.jpg"
       ],
       "credits": [
         {
@@ -2131,7 +2131,7 @@
     "seasonal-veg": {
       "name": "Seasonal Veg",
       "images": [
-        "images/dishes/seasonal-veg-1.jpg"
+        "/images/dishes/seasonal-veg-1.jpg"
       ],
       "credits": [
         {
@@ -2145,7 +2145,7 @@
     "semiya-kheer": {
       "name": "Semiya Kheer",
       "images": [
-        "images/dishes/semiya-kheer-1.jpg"
+        "/images/dishes/semiya-kheer-1.jpg"
       ],
       "credits": [
         {
@@ -2159,7 +2159,7 @@
     "senaga-pappu": {
       "name": "Senaga Pappu",
       "images": [
-        "images/dishes/senaga-pappu-1.jpg"
+        "/images/dishes/senaga-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -2173,7 +2173,7 @@
     "soya-biryani": {
       "name": "Soya Biryani",
       "images": [
-        "images/dishes/soya-biryani-1.jpg"
+        "/images/dishes/soya-biryani-1.jpg"
       ],
       "credits": [
         {
@@ -2187,7 +2187,7 @@
     "soya-chaap-masala": {
       "name": "Soya Chaap Masala",
       "images": [
-        "images/dishes/soya-chaap-masala-1.jpg"
+        "/images/dishes/soya-chaap-masala-1.jpg"
       ],
       "credits": [
         {
@@ -2201,7 +2201,7 @@
     "soya-paneer-bhurji": {
       "name": "Soya Paneer Bhurji",
       "images": [
-        "images/dishes/soya-paneer-bhurji-1.jpg"
+        "/images/dishes/soya-paneer-bhurji-1.jpg"
       ],
       "credits": [
         {
@@ -2215,7 +2215,7 @@
     "soya-paneer-prantha": {
       "name": "Soya Paneer Paratha",
       "images": [
-        "images/dishes/soya-paneer-prantha-1.jpg"
+        "/images/dishes/soya-paneer-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -2229,7 +2229,7 @@
     "soyaseed-sprouts": {
       "name": "Soyaseed Sprouts",
       "images": [
-        "images/dishes/soyaseed-sprouts-1.jpg"
+        "/images/dishes/soyaseed-sprouts-1.jpg"
       ],
       "credits": [
         {
@@ -2243,7 +2243,7 @@
     "spinach-roti": {
       "name": "Spinach Roti",
       "images": [
-        "images/dishes/spinach-roti-1.jpg"
+        "/images/dishes/spinach-roti-1.jpg"
       ],
       "credits": [
         {
@@ -2257,7 +2257,7 @@
     "stuffed-prantha": {
       "name": "Stuffed Mix Paratha",
       "images": [
-        "images/dishes/stuffed-prantha-1.jpg"
+        "/images/dishes/stuffed-prantha-1.jpg"
       ],
       "credits": [
         {
@@ -2271,7 +2271,7 @@
     "suji-halwa": {
       "name": "Suji Halwa",
       "images": [
-        "images/dishes/suji-halwa-1.jpg"
+        "/images/dishes/suji-halwa-1.jpg"
       ],
       "credits": [
         {
@@ -2285,7 +2285,7 @@
     "sweet-dalia": {
       "name": "Sweet Dalia",
       "images": [
-        "images/dishes/sweet-dalia-1.jpg"
+        "/images/dishes/sweet-dalia-1.jpg"
       ],
       "credits": [
         {
@@ -2299,7 +2299,7 @@
     "tamarind-rasam": {
       "name": "Tamarind Rasam",
       "images": [
-        "images/dishes/tamarind-rasam-1.jpg"
+        "/images/dishes/tamarind-rasam-1.jpg"
       ],
       "credits": [
         {
@@ -2313,7 +2313,7 @@
     "thakkali-sambhar": {
       "name": "Thakkali Sambhar",
       "images": [
-        "images/dishes/thakkali-sambhar-1.jpg"
+        "/images/dishes/thakkali-sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -2327,7 +2327,7 @@
     "tomato-bath": {
       "name": "Tomato Bath",
       "images": [
-        "images/dishes/tomato-bath-1.jpg"
+        "/images/dishes/tomato-bath-1.jpg"
       ],
       "credits": [
         {
@@ -2341,7 +2341,7 @@
     "tomato-chutney": {
       "name": "Tomato Chutney",
       "images": [
-        "images/dishes/tomato-chutney-1.jpg"
+        "/images/dishes/tomato-chutney-1.jpg"
       ],
       "credits": [
         {
@@ -2355,7 +2355,7 @@
     "tomato-gojju": {
       "name": "Tomato Gojju",
       "images": [
-        "images/dishes/tomato-gojju-1.jpg"
+        "/images/dishes/tomato-gojju-1.jpg"
       ],
       "credits": [
         {
@@ -2369,7 +2369,7 @@
     "tomato-pappu": {
       "name": "Tomato Pappu",
       "images": [
-        "images/dishes/tomato-pappu-1.jpg"
+        "/images/dishes/tomato-pappu-1.jpg"
       ],
       "credits": [
         {
@@ -2383,7 +2383,7 @@
     "tomato-rasam": {
       "name": "Tomato Rasam",
       "images": [
-        "images/dishes/tomato-rasam-1.jpg"
+        "/images/dishes/tomato-rasam-1.jpg"
       ],
       "credits": [
         {
@@ -2397,7 +2397,7 @@
     "tomato-rice": {
       "name": "Tomato Rice",
       "images": [
-        "images/dishes/tomato-rice-1.jpg"
+        "/images/dishes/tomato-rice-1.jpg"
       ],
       "credits": [
         {
@@ -2411,7 +2411,7 @@
     "vada-curry": {
       "name": "Vada Curry",
       "images": [
-        "images/dishes/vada-curry-1.jpg"
+        "/images/dishes/vada-curry-1.jpg"
       ],
       "credits": [
         {
@@ -2425,7 +2425,7 @@
     "vada-pav": {
       "name": "Vada Pav",
       "images": [
-        "images/dishes/vada-pav-1.jpg"
+        "/images/dishes/vada-pav-1.jpg"
       ],
       "credits": [
         {
@@ -2439,7 +2439,7 @@
     "vankaya-curry": {
       "name": "Vankaya Curry",
       "images": [
-        "images/dishes/vankaya-curry-1.jpg"
+        "/images/dishes/vankaya-curry-1.jpg"
       ],
       "credits": [
         {
@@ -2453,7 +2453,7 @@
     "veg-65": {
       "name": "Veg 65",
       "images": [
-        "images/dishes/veg-65-1.jpg"
+        "/images/dishes/veg-65-1.jpg"
       ],
       "credits": [
         {
@@ -2467,7 +2467,7 @@
     "veg-bajji": {
       "name": "Veg Bajji",
       "images": [
-        "images/dishes/veg-bajji-1.jpg"
+        "/images/dishes/veg-bajji-1.jpg"
       ],
       "credits": [
         {
@@ -2481,7 +2481,7 @@
     "veg-coleslaw-sandwich": {
       "name": "Veg Coleslaw Sandwich",
       "images": [
-        "images/dishes/veg-coleslaw-sandwich-1.jpg"
+        "/images/dishes/veg-coleslaw-sandwich-1.jpg"
       ],
       "credits": [
         {
@@ -2495,7 +2495,7 @@
     "veg-dum-biryani": {
       "name": "Veg Dum Biryani",
       "images": [
-        "images/dishes/veg-dum-biryani-1.jpg"
+        "/images/dishes/veg-dum-biryani-1.jpg"
       ],
       "credits": [
         {
@@ -2509,7 +2509,7 @@
     "veg-macaroni": {
       "name": "Veg Macaroni",
       "images": [
-        "images/dishes/veg-macaroni-1.jpg"
+        "/images/dishes/veg-macaroni-1.jpg"
       ],
       "credits": [
         {
@@ -2523,7 +2523,7 @@
     "veg-pulao": {
       "name": "Veg Pulao",
       "images": [
-        "images/dishes/veg-pulao-1.jpg"
+        "/images/dishes/veg-pulao-1.jpg"
       ],
       "credits": [
         {
@@ -2537,7 +2537,7 @@
     "veg-rawa-upma": {
       "name": "Veg Rawa Upma",
       "images": [
-        "images/dishes/veg-rawa-upma-1.jpg"
+        "/images/dishes/veg-rawa-upma-1.jpg"
       ],
       "credits": [
         {
@@ -2551,7 +2551,7 @@
     "veg-stuffed-toast": {
       "name": "Veg Stuffed Toast",
       "images": [
-        "images/dishes/veg-stuffed-toast-1.jpg"
+        "/images/dishes/veg-stuffed-toast-1.jpg"
       ],
       "credits": [
         {
@@ -2565,7 +2565,7 @@
     "vegetable-dalia": {
       "name": "Vegetable Dalia",
       "images": [
-        "images/dishes/vegetable-dalia-1.jpg"
+        "/images/dishes/vegetable-dalia-1.jpg"
       ],
       "credits": [
         {
@@ -2579,7 +2579,7 @@
     "vegetable-khichdi": {
       "name": "Vegetable Khichdi",
       "images": [
-        "images/dishes/vegetable-khichdi-1.jpg"
+        "/images/dishes/vegetable-khichdi-1.jpg"
       ],
       "credits": [
         {
@@ -2593,7 +2593,7 @@
     "vegetable-kurma": {
       "name": "Vegetable Kurma",
       "images": [
-        "images/dishes/vegetable-kurma-1.jpg"
+        "/images/dishes/vegetable-kurma-1.jpg"
       ],
       "credits": [
         {
@@ -2607,7 +2607,7 @@
     "vegetable-sagu": {
       "name": "Vegetable Sagu",
       "images": [
-        "images/dishes/vegetable-sagu-1.jpg"
+        "/images/dishes/vegetable-sagu-1.jpg"
       ],
       "credits": [
         {
@@ -2621,7 +2621,7 @@
     "vengaya-sambhar": {
       "name": "Vengaya Sambhar",
       "images": [
-        "images/dishes/vengaya-sambhar-1.jpg"
+        "/images/dishes/vengaya-sambhar-1.jpg"
       ],
       "credits": [
         {
@@ -2635,7 +2635,7 @@
     "vermicelli-upma": {
       "name": "Vermicelli Upma",
       "images": [
-        "images/dishes/vermicelli-upma-1.jpg"
+        "/images/dishes/vermicelli-upma-1.jpg"
       ],
       "credits": [
         {
@@ -2649,7 +2649,7 @@
     "white-bread": {
       "name": "White Bread",
       "images": [
-        "images/dishes/white-bread-1.jpg"
+        "/images/dishes/white-bread-1.jpg"
       ],
       "credits": [
         {
@@ -2663,7 +2663,7 @@
     "yellow-dal-fry": {
       "name": "Yellow Dal Fry",
       "images": [
-        "images/dishes/yellow-dal-fry-1.jpg"
+        "/images/dishes/yellow-dal-fry-1.jpg"
       ],
       "credits": [
         {
@@ -2677,7 +2677,7 @@
     "yellow-moong-dal": {
       "name": "Yellow Moong Dal",
       "images": [
-        "images/dishes/yellow-moong-dal-1.jpg"
+        "/images/dishes/yellow-moong-dal-1.jpg"
       ],
       "credits": [
         {

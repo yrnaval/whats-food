@@ -1,64 +1,16 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Mess Menu</title>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#cdd2d6;--tray:#a9b0b6;--cell:#eceff1;--ink:#1c2833;--mute:#58646e;--hot:#e8a317;--green:#3f7a3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b2228;--tray:#3a444c;--cell:#27313a;--ink:#e8ecef;--mute:#9aa7b1;--hot:#f0b83a;--green:#7fc276}}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
-main{max-width:1000px;margin:0 auto;padding:20px 14px 40px}
-h1{font:900 clamp(44px,11vw,84px)/.9 "Big Shoulders Display",Impact,sans-serif;margin:0;letter-spacing:.5px}
-.sub{color:var(--mute);margin:8px 0 18px}
-.strip{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px}
-.strip button{flex:none;width:64px;padding:8px 0;border:2px solid var(--tray);border-radius:50%/42%;background:var(--cell);color:var(--ink);font:600 13px Figtree,sans-serif;cursor:pointer}
-.strip button b{display:block;font:700 22px "Big Shoulders Display",Impact,sans-serif}
-.strip button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#1c2833}
-.strip button:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-.title{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
-.title h2{font:900 34px "Big Shoulders Display",Impact,sans-serif;margin:0}
-.tray{background:var(--tray);padding:14px;border-radius:30px;display:grid;gap:12px;grid-template-columns:1fr 1.3fr;grid-template-areas:"b l" "s l" "d d"}
-.c{background:var(--cell);border-radius:26px 26px 40px 18px;padding:16px 18px 18px;box-shadow:inset 0 3px 8px rgba(0,0,0,.22)}
-.c:nth-child(2){border-radius:18px 40px 26px 26px}.c:nth-child(3){border-radius:40px 18px 26px 26px}.c:nth-child(4){border-radius:26px}
-.c.now{box-shadow:inset 0 3px 8px rgba(0,0,0,.22),0 0 0 4px var(--hot)}
-.b{grid-area:b}.l{grid-area:l}.s{grid-area:s}.d{grid-area:d}
-.c h3{font:700 26px "Big Shoulders Display",Impact,sans-serif;margin:0}.t{font-size:13px;color:var(--mute);margin:0 0 8px}
-.c ul{margin:0 0 8px;padding-left:18px}.c li{margin:2px 0}
-.k{font-weight:600;color:var(--green);font-size:14px;margin:8px 0 2px}
-.dd{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
-.note{color:var(--mute);font-size:13px;margin-top:14px}
-details{margin-top:22px;background:var(--cell);border-radius:20px;padding:14px 18px}summary{cursor:pointer;font:700 22px "Big Shoulders Display",Impact,sans-serif}
-.c{position:relative}.c .mh,.c h3+.t,.c .mh+.t{padding-right:72px}.mh{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}.vimg{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1.5px solid var(--tray);background:var(--bg);color:var(--ink);font:600 12px/1.2 Figtree,sans-serif;text-decoration:none;white-space:nowrap;transition:border-color .15s,background .15s,color .15s}.vimg:hover{border-color:var(--hot);background:var(--hot);color:#1c2833}.vimg:focus-visible{outline:3px solid var(--green);outline-offset:2px}.vimg svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.art{position:absolute;top:12px;right:14px;width:64px;height:64px}.art *{stroke:var(--ink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.art .f{fill:var(--hot);stroke:none}.art .g{fill:var(--green);stroke:none}.st{animation:st 2.4s ease-in-out infinite}@keyframes st{50%{transform:translateY(-4px);opacity:.4}}@media(prefers-reduced-motion:reduce){.st{animation:none}}.live{display:inline-block;background:var(--ink);color:var(--cell);padding:4px 14px;border-radius:14px 4px 14px 4px;font:700 18px "Big Shoulders Display",Impact,sans-serif;margin:0 0 14px}
-@media(max-width:700px){.tray{grid-template-columns:1fr;grid-template-areas:"b" "l" "s" "d"}.dd{grid-template-columns:1fr}}
-</style></head><body><main>
-<h1>What’s in<br>the mess</h1><p class="sub" id="sub"></p>
-<div class="strip" id="strip" role="group" aria-label="Pick a day"></div>
-<div class="title"><h2 id="dt"></h2><span id="cy" class="t"></span></div>
-<div id="live"></div><div class="tray" id="tray"></div>
-<p class="note">Lunch and dinner were typed in from a PDF whose layout was scrambled, so check anything odd against the printed menu. The seasonal vegetable is listed in the menu’s Nov–Feb column. Menu can change after student committee feedback.</p>
-<details><summary>Special food services 2026–27</summary><ul>
-<li>Soft food facility, packed breakfast option and lunch box delivery: opt in through UMS → Administrative → Residential Services → Special Food Services.</li>
-<li>Fasting and satvik meals during fasting periods.</li><li>Warm drinking water at the mess in winters.</li>
-<li>Extra milk and fresh fruit at the café, cash only.</li></ul></details>
-</main><script src="data/menu.js"></script><script>
-const now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-const li=s=>"<ul>"+s.split(", ").filter(Boolean).map(x=>"<li>"+x[0].toUpperCase()+x.slice(1)+"</li>").join("")+"</ul>";
-const C=x=>x.trim()[0].toUpperCase()+x.trim().slice(1);const ul=s=>"<ul>"+s.split(", ").map(x=>"<li>"+C(x)+"</li>").join("")+"</ul>";const bl=s=>"<ul>"+s.replace(/(mooli|aloo|gobhi)\/(onion|mooli)/g,"$1 or $2").split("/").map(x=>"<li>"+C(x)+"</li>").join("")+"</ul>";
-const ART=['<path class="f" d="M19.6 31h24.8l-1.7 19a3 3 0 0 1-3 3H24.3a3 3 0 0 1-3-3z"/><path d="M18 22h28l-3 28a4 4 0 0 1-4 3H25a4 4 0 0 1-4-3z"/><path class="st" d="M26 8c-3 4 3 5 0 9M34 8c-3 4 3 5 0 9"/>','<circle cx="32" cy="36" r="22"/><circle class="f" cx="24" cy="31" r="6"/><circle class="g" cx="40" cy="31" r="6"/><path d="M22 46q10 6 20 0"/><path class="st" d="M30 6c-2 3 2 4 0 7"/>','<path d="M8 52 32 10l24 42z"/><path class="f" d="M32 24 22 42h20z"/>','<path d="M42 10a20 20 0 1 0 12 30 16 16 0 0 1-12-30z"/><circle class="f" cx="50" cy="50" r="6"/>'];
-const MK=["breakfast","lunch","snacks","dinner"],PIC='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="M21 15l-5-5-6 6-3-3-4 4"/></svg>';
-let sel=0;const sq=new URLSearchParams(location.search).get("sel");if(sq!==null&&/^\d+$/.test(sq)&&+sq>=0&&+sq<14)sel=+sq;
-function show(){const d=new Date(t0.getTime()+sel*day),i=idx(d),m=M[i],dw=i%7,sun=dw===0,tm=sun?T.h:T.w,rg=sun?hol:R,cy=Math.floor(i/7)+1,dnSlug=DF[dw].toLowerCase();
-const mins=now.getHours()*60+now.getMinutes();let cur=-1;if(sel===0)for(let k=0;k<4;k++)if(mins<rg[k][1]){cur=k;break;}
-const cof=[9,10,11,0,1,2].includes(d.getMonth())?"Tea and coffee":"Tea and a cold drink";
-const sp=s=>{const p=s.split(";");return`<div class="k">South Indian</div>${ul(p[0])}<div class="k">North Indian</div>${ul(p[1])}`};
-const dn=m[3].split(";");
-const c=(k,cl,n,body)=>`<section class="c ${cl}${cur===k?" now":""}"><svg class="art" viewBox="0 0 64 64" aria-hidden="true">${ART[k]}</svg><div class="mh"><h3>${n}</h3><a class="vimg" href="images.html?day=${dnSlug}&cycle=${cy}&meal=${MK[k]}&sel=${sel}" aria-label="View images for ${n}">${PIC}View Images</a></div><p class="t">${tm[k]}${cur===k?" · on now or next":""}</p>${body}</section>`;
-document.getElementById("dt").textContent=DF[d.getDay()]+", "+d.getDate()+" "+d.toLocaleString("en",{month:"long"});
-const nm=["Breakfast","Lunch","Evening snacks","Dinner"],f=x=>Math.floor(x/60)+"h "+x%60+"m";document.getElementById("live").innerHTML=sel||cur<0?"":`<span class="live">${mins>=rg[cur][0]?nm[cur]+" is on, closes in "+f(rg[cur][1]-mins):nm[cur]+" opens in "+f(rg[cur][0]-mins)}</span>`;document.getElementById("cy").textContent="Menu "+cy+" of 2 · "+DF[dw];
-document.getElementById("tray").innerHTML=c(0,"b","Breakfast",bl(m[0])+"<p class=t>Jam, masala tea, coffee</p>")+
-c(1,"l","Lunch",sp(m[2]))+c(2,"s","Evening snacks",ul(m[1])+`<p class="t">${cof}</p>`)+
-c(3,"d","Dinner",`<div class="dd"><div><div class="k">South Indian</div>${ul(dn[0])}</div><div><div class="k">North Indian</div>${ul(dn[1])}</div></div><div class="k">Dessert</div>${ul(m[4])}`);
-document.querySelectorAll("#strip button").forEach((b,j)=>b.setAttribute("aria-pressed",j===sel));}
-document.getElementById("strip").innerHTML=[...Array(14)].map((_,j)=>{const d=new Date(t0.getTime()+j*day);return`<button data-j="${j}" aria-label="${DF[d.getDay()]} ${d.getDate()}">${j?D[d.getDay()]:"Today"}<b>${d.getDate()}</b></button>`}).join("");
-document.getElementById("strip").onclick=e=>{const b=e.target.closest("button");if(b){sel=+b.dataset.j;try{history.replaceState(null,"",sel?"?sel="+sel:location.pathname)}catch(_){}show()}};
-document.getElementById("sub").textContent="Boys hostel mess, 2026–27. Pick a day to see all four meals.";
-show();
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mess Menu</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

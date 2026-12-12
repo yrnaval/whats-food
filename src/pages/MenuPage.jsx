@@ -1,38 +1,12 @@
-import { useEffect } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import FoodSearch from "../components/FoodSearch";
+import MealBody from "../components/MealBody";
 import MealCard from "../components/MealCard";
 import { D, DF, M, T, R, hol, DAY_MS, idx } from "../data/menu";
 
 const MEAL_SLUGS = ["breakfast", "lunch", "snacks", "dinner"];
 const MEAL_NAMES = ["Breakfast", "Lunch", "Evening snacks", "Dinner"];
-
-function cap(text) {
-  const trimmed = text.trim();
-  return trimmed ? trimmed[0].toUpperCase() + trimmed.slice(1) : "";
-}
-
-function renderCommaList(str) {
-  return (
-    <ul>
-      {str.split(", ").map((item, i) => (
-        <li key={i}>{cap(item)}</li>
-      ))}
-    </ul>
-  );
-}
-
-function renderBreakfastList(str) {
-  const parts = str
-    .replace(/(mooli|aloo|gobhi)\/(onion|mooli)/g, "$1 or $2")
-    .split("/");
-  return (
-    <ul>
-      {parts.map((item, i) => (
-        <li key={i}>{cap(item)}</li>
-      ))}
-    </ul>
-  );
-}
 
 function formatDuration(mins) {
   return `${Math.floor(mins / 60)}h ${mins % 60}m`;
@@ -40,6 +14,15 @@ function formatDuration(mins) {
 
 export default function MenuPage() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const [activeMatch, setActiveMatch] = useState(null);
+  const [now, setNow] = useState(() => new Date());
+  const trayRef = useRef(null);
+
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 30000);
+    return () => clearInterval(timer);
+  }, []);
+
   const sq = searchParams.get("sel");
   const sel = sq !== null && /^\d+$/.test(sq) && +sq >= 0 && +sq < 14 ? Number(sq) : 0;
 
@@ -47,7 +30,20 @@ export default function MenuPage() {
     document.title = "Mess Menu";
   }, []);
 
-  const now = new Date();
+  const handleActiveMatchChange = useCallback((match) => {
+    setActiveMatch(match);
+  }, []);
+
+  const handleJumpToDay = useCallback(
+    (dayOffset) => {
+      setSearchParams(dayOffset ? { sel: String(dayOffset) } : {}, { replace: true });
+      requestAnimationFrame(() => {
+        trayRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    },
+    [setSearchParams]
+  );
+
   const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const d = new Date(t0.getTime() + sel * DAY_MS);
   const i = idx(d);
@@ -70,14 +66,15 @@ export default function MenuPage() {
     }
   }
 
-  const cof = [9, 10, 11, 0, 1, 2].includes(d.getMonth())
-    ? "Tea and coffee"
-    : "Tea and a cold drink";
-  const lunchParts = m[2].split(";");
-  const dinnerParts = m[3].split(";");
-
   const imagesHref = (mealKey) =>
     `/images?day=${dnSlug}&cycle=${cy}&meal=${mealKey}&sel=${sel}`;
+
+  const mealHighlightTerms = (mealKey) => {
+    if (activeMatch && activeMatch.dayOffset === sel && activeMatch.mealKey === mealKey) {
+      return activeMatch.highlightTerms;
+    }
+    return null;
+  };
 
   return (
     <main>
@@ -87,6 +84,12 @@ export default function MenuPage() {
         the mess
       </h1>
       <p className="sub">Boys hostel mess, 2026–27. Pick a day to see all four meals.</p>
+
+      <FoodSearch
+        now={now}
+        onJumpToDay={handleJumpToDay}
+        onActiveMatchChange={handleActiveMatchChange}
+      />
 
       <div className="strip" role="group" aria-label="Pick a day">
         {Array.from({ length: 14 }, (_, j) => {
@@ -127,7 +130,7 @@ export default function MenuPage() {
         </div>
       )}
 
-      <div className="tray">
+      <div className="tray" ref={trayRef}>
         <MealCard
           mealIndex={0}
           areaClass="b"
@@ -136,8 +139,12 @@ export default function MenuPage() {
           isCurrent={cur === 0}
           imagesHref={imagesHref(MEAL_SLUGS[0])}
         >
-          {renderBreakfastList(m[0])}
-          <p className="t">Jam, masala tea, coffee</p>
+          <MealBody
+            mealKey="breakfast"
+            menuRow={m}
+            date={d}
+            highlightTerms={mealHighlightTerms("breakfast")}
+          />
         </MealCard>
 
         <MealCard
@@ -148,10 +155,12 @@ export default function MenuPage() {
           isCurrent={cur === 1}
           imagesHref={imagesHref(MEAL_SLUGS[1])}
         >
-          <div className="k">South Indian</div>
-          {renderCommaList(lunchParts[0])}
-          <div className="k">North Indian</div>
-          {renderCommaList(lunchParts[1])}
+          <MealBody
+            mealKey="lunch"
+            menuRow={m}
+            date={d}
+            highlightTerms={mealHighlightTerms("lunch")}
+          />
         </MealCard>
 
         <MealCard
@@ -162,8 +171,12 @@ export default function MenuPage() {
           isCurrent={cur === 2}
           imagesHref={imagesHref(MEAL_SLUGS[2])}
         >
-          {renderCommaList(m[1])}
-          <p className="t">{cof}</p>
+          <MealBody
+            mealKey="snacks"
+            menuRow={m}
+            date={d}
+            highlightTerms={mealHighlightTerms("snacks")}
+          />
         </MealCard>
 
         <MealCard
@@ -174,18 +187,12 @@ export default function MenuPage() {
           isCurrent={cur === 3}
           imagesHref={imagesHref(MEAL_SLUGS[3])}
         >
-          <div className="dd">
-            <div>
-              <div className="k">South Indian</div>
-              {renderCommaList(dinnerParts[0])}
-            </div>
-            <div>
-              <div className="k">North Indian</div>
-              {renderCommaList(dinnerParts[1])}
-            </div>
-          </div>
-          <div className="k">Dessert</div>
-          {renderCommaList(m[4])}
+          <MealBody
+            mealKey="dinner"
+            menuRow={m}
+            date={d}
+            highlightTerms={mealHighlightTerms("dinner")}
+          />
         </MealCard>
       </div>
 

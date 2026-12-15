@@ -4,6 +4,7 @@ import FoodSearch from "../components/FoodSearch";
 import MealBody from "../components/MealBody";
 import MealCard from "../components/MealCard";
 import { D, DF, M, T, R, hol, DAY_MS, idx } from "../data/menu";
+import { triggerReminderDownload } from "../utils/reminders";
 
 const MEAL_SLUGS = ["breakfast", "lunch", "snacks", "dinner"];
 const MEAL_NAMES = ["Breakfast", "Lunch", "Evening snacks", "Dinner"];
@@ -76,6 +77,17 @@ export default function MenuPage() {
     return null;
   };
 
+  const canRemindMeal = (timingIndex) => sel > 0 || mins < rg[timingIndex][1];
+
+  const handleMealRemind = (mealKey) => {
+    triggerReminderDownload({
+      date: d,
+      mealKey,
+      menuRow: m,
+      now
+    });
+  };
+
   return (
     <main>
       <h1>
@@ -138,6 +150,8 @@ export default function MenuPage() {
           timing={tm[0]}
           isCurrent={cur === 0}
           imagesHref={imagesHref(MEAL_SLUGS[0])}
+          canRemind={canRemindMeal(0)}
+          onRemind={() => handleMealRemind("breakfast")}
         >
           <MealBody
             mealKey="breakfast"
@@ -154,6 +168,8 @@ export default function MenuPage() {
           timing={tm[1]}
           isCurrent={cur === 1}
           imagesHref={imagesHref(MEAL_SLUGS[1])}
+          canRemind={canRemindMeal(1)}
+          onRemind={() => handleMealRemind("lunch")}
         >
           <MealBody
             mealKey="lunch"
@@ -170,6 +186,8 @@ export default function MenuPage() {
           timing={tm[2]}
           isCurrent={cur === 2}
           imagesHref={imagesHref(MEAL_SLUGS[2])}
+          canRemind={canRemindMeal(2)}
+          onRemind={() => handleMealRemind("snacks")}
         >
           <MealBody
             mealKey="snacks"
@@ -186,6 +204,8 @@ export default function MenuPage() {
           timing={tm[3]}
           isCurrent={cur === 3}
           imagesHref={imagesHref(MEAL_SLUGS[3])}
+          canRemind={canRemindMeal(3)}
+          onRemind={() => handleMealRemind("dinner")}
         >
           <MealBody
             mealKey="dinner"

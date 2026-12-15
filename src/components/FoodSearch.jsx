@@ -5,6 +5,7 @@ import {
   formatWaitSummary,
   getSearchSuggestions
 } from "../utils/search";
+import { triggerReminderDownload } from "../utils/reminders";
 import MealBody from "./MealBody";
 
 export default function FoodSearch({ now, onJumpToDay, onActiveMatchChange }) {
@@ -88,6 +89,22 @@ export default function FoodSearch({ now, onJumpToDay, onActiveMatchChange }) {
   const formattedDate = selectedOcc
     ? `${selectedOcc.dayName}, ${selectedOcc.date.getDate()} ${selectedOcc.date.toLocaleString("en", { month: "long" })}`
     : "";
+  const remindDishName = selectedOcc
+    ? selectedOcc.matchedDishes.length === 1
+      ? selectedOcc.matchedDishes[0].raw
+      : activeQuery.trim()
+    : "";
+
+  function handleDishRemind() {
+    if (!selectedOcc) return;
+    triggerReminderDownload({
+      date: selectedOcc.date,
+      mealKey: selectedOcc.mealKey,
+      menuRow: selectedOcc.menuRow,
+      dishName: remindDishName,
+      now
+    });
+  }
 
   return (
     <section className="search-box" ref={containerRef} aria-label="Search mess food">
@@ -189,6 +206,18 @@ export default function FoodSearch({ now, onJumpToDay, onActiveMatchChange }) {
                   </p>
                 </div>
                 <div className="sr-actions">
+                  <button
+                    type="button"
+                    className="sr-remind"
+                    onClick={handleDishRemind}
+                    aria-label={`Add iPhone reminder for ${remindDishName}`}
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                      <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                    </svg>
+                    Add Reminder · {remindDishName}
+                  </button>
                   <Link
                     className="vimg"
                     to={`/images?day=${selectedOcc.dayName.toLowerCase()}&cycle=${selectedOcc.cycle}&meal=${selectedOcc.mealKey}&sel=${selectedOcc.dayOffset}`}

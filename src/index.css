@@ -243,7 +243,9 @@ summary {
   color: #1c2833;
 }
 
-.vimg svg {
+.vimg svg,
+.rmd-btn svg,
+.sr-remind svg {
   width: 14px;
   height: 14px;
   stroke: currentColor;
@@ -251,6 +253,34 @@ summary {
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.rmd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--green);
+  background: transparent;
+  color: var(--ink);
+  font: 600 12px/1.2 Figtree, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.rmd-btn:hover {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+
+.rmd-btn:focus-visible,
+.sr-remind:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
 }
 
 .art {
@@ -776,6 +806,24 @@ dialog.lightbox::backdrop {
 .sr-jump:hover,
 .sr-close:hover {
   border-color: var(--hot);
+}
+
+.sr-remind {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1.5px solid var(--hot);
+  background: var(--hot);
+  color: #1c2833;
+  font: 700 12px/1.3 Figtree, system-ui, sans-serif;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.sr-remind:hover {
+  filter: brightness(0.95);
 }
 
 .sr-meal-wrap {
